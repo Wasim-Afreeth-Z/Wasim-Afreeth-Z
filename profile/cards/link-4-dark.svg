@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="302" height="92" viewBox="0 0 302 92" role="img" aria-label="Portfolio — Angular Portfolio">
+  <title>Portfolio — Angular Portfolio</title>
+  <style>
+
+    @font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url(data:font/woff2;base64,d09GMgABAAAAAAU8ABAAAAAACggAAATiAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiIbHhxaBmA/U1RBVF4AfBEICodMhiELJAABNgIkA0QEIAWEPgcgDAcbHwijopTQmZD95YENxtSH+iK0CCHCxGFcx77EnHHy9WfufcXwiGZw4ltqCKEJ6+r+KZhQ1o+bCv6/1nrPfT0ztdv9CVhFs/sIKkA6btbOBqh8KkITChVFpEhIoJ/s7N9B3lxygHc2ECfe04b3hUpQ/WvVrITO5OHb+X4FEUWwG+A4oHB3gU9kJKOx/P4HeIetdYuCGITaJcF7QsPtt9P0f5l/4ZTSmj1ZU/tXlq2qJRa+qWqdBURFClgxbEJNiWlmBSgUkJ+cm5xRG3Q3OVBvrwqBEgBgHHEklpCcMiLgtaiWcO6X6SBdBPgvAAFvBiVx4mhi4dg85AJd81JC5t/SvWE9rbOeWUgHiiACIJdNGGUHR2VVl4lhj5kAjoCtNekNEjDk+ZKy4+EDgGc6xOuff4D59zTSIeH9LNiwB6BDCpEcAzWSQI/EfTQYSwCO33g2oRzpUyqVIxYVACDggEWky2AfYM1DNQH9AAy4g+3KSMmO3bVOviSJDogKFkCbxYiIpxhC+2Eeia3qpuqEIw4H8h9ywP4ERE+aKgdQCYAuQBXQALQBGgA1AAADWbG0JSZq6tEzA3XZfGm+NdS0l/nyuqqyuuqqkrATtvyyX9wIyzdZdx0dIQ7FeEmKF96bC0WpQO+XMqqgEFS4PkOLf60FtZiXr0+xTNaVzzbpCc4rLLLAqhsEvC3Jlri04vsJ0We0F1ZS+oJC5PXrVHd8JANeLIJ4fakFSjO+UlUTpRYCIY6CA4Ur7e4JWWwv4246GnkJQvrFsn4DZtGLH9JDpNSuW9rD7TJpDuy1vcEW+4vK4ziZDbOzh6KR9il75x69jfH1OFwBld4rn9r/yqXqarrDP7YHr3me/kEnhQZd2RfkbW9fsX1MIJqYFAjHtsPv/IrHJJN7jPoLQ323hntQM2VJF0S1Rucc1i010Xnvxm38QQGpnupVnOvoaet8BR8OH3PMidQS0XHN8brsGudzzfPDcGNXW33NggRPYe64ks/V43lHzIHn9NzaCcZzC2jzqMSiV3M4w1P8SXrScQ6PTHJJmjwR6DXX116QfP+aBhZ1Cxua+F1vzT0XTdUbiKsasDVa6CIOkgv4WuwzRSzBsXeDwySXdEBbGuXs6XegHVS/ndkozGFHO1G/owopxxAid5A4NjZKIQ18DsA0muiSatIss8iM/lk7y1KBJnmjIySfdEBQqJDyuQc1Bw928JFH3KnxPRpozXCGQ9hhcUxO8YaGSd6k/Rs4GoK2dSx1Ta2GxdLU1qghsQ8SkFCRR0tSgCXIyMNJGVcRYHPJG7+VlO7kjX/NOfcdgPd3zxwAF39w+9PPEW1mSnoBkGAACH4Vj61OEN6+BCTgpysTTWCJoBdsgGAcTKJ6qHXaKmBgCCy/6RkAXwhU2i7nluT4yzkGgoyjlgce+QGZ0uIR05R5znT22cGMjPAzY01kjMSQeiFBibqp6Aivyoew/rlWkAnmMeZg88RisFk0DyMfWkBQjIRPDCUCo82LkmPMY3TQ8AmIm4VFGPhEptD0dxF6derVo2e7m+BiiO4Ny2uMBGXs8t7G8Bd2cjFCloh8UfdUe3cUJeg64BvhyVGVSJad5uPZGkXiWTaIEVlkbz4yGhNq1I/q0iWAnvwhcW6dPBhzui5YbNd3Uy2S+LL9Ty9AKu/F/y3aDAA=) format('woff2');}
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAAAQEABAAAAAACAAAAAOpAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiIbHhxaBmA/U1RBVEwAbBEICoQcgz8LGgABNgIkAzAEIAWEJgcgDAcbbwbIPgxwQzYPoDWEpvWUPGJCKGZRWm63sh08v/Ljnrng/2s/9Ny3n/cHAFUcKVTMKhJ4PFkquMqqCgVoRHVZdirJBf5nf+8d5LefZA36Vht4+pwcEpmUVuLGA3A/e8sEicLZxmvd7poOO3T6Rc6PTg81WitpouxseQ8WYEBZEGAAUu3abjqEbBB1a6nXuiR1IWtiVAIjVDhu5svnPyxAfyTF5sv/wjIrLtVf+n+xlsOAB2P8llq0FSrdntItQCGvDUunCAUzAcnENOKYYeyCF3g1AjkAMI6IOI6EUnwPZOoNqxhP9XaoFwAeADrkHlKVn0cOZ3MJaAVaXdYh0IgHhAmTdHgyH4N6IIwAIIlEbPPtQXgt/JEQFvg1wGQ0X1uooWFgSNn68jeZGALwnGa5yO29wv2oqxkq7n4Da9tn0KyGSMJAuUrQrvJmJ5SrALYvZ2MVRUi5ao5YqBgABAyguH0E2wT2BsCAA+WqCJSrtgYo1a6KaWYWEBaTlJH7h6rq/0mO1pQvKRIY3fVPEYAcQDUgA8+AV0WUg5zRP8OYnUhAubQ8KyotrCxr9qG/updz1Swzl8WPu9hM8C6TV5t4sqCCCIa9GvwFhqWC4D1VBufde7akoafLFjFSx4pppOMvJ5wvCT2+v2iLQNYUstzl9JCXX7j0XDy7wZNlH+QZOudt+n97yOItyGV8f5SlKfRvXet/t7+e4adUumw+7TAdJW7/Z1W/Z3ML/fnL6KX54v4Ei8GMI5gZ1w/Hgh5FjZ6fAZcc2aazZ6SbUpsJ0JUqf46XbDH+kTFqgL7Z9VMpecYmLp1qF8JjJo/zWKPHH59Fr1QYYTJFw3BDaOZ2Gdq3z+LwdP/mKaLtnAG3aF/Vxq/awcusTTWI+HK2sBvAFLCOKzWuqQDWC/YfH74l6v+fOPcL8GW/aLD79+nP8QHbjPwmEQMg/Gi/bXZw9yVdVLDTeXiNV8IApq4eQ1BiCrhvAuAzArmnJF4SLbWfY8C7xFE0BT7yMyOp90Em8ZGcPusU6DRDoVpKTaQdSkuQq6SIxEcqIpf9RsU0ggVJcbMSNHJmxYTNc/ELCwrJ0fLLkcqYFZaQZZCUkEQglRSzwMkvIyssKQFBRURFQZnoQziL2Ib2HI+WFG9DC259+WqZpJSyzFWMB3ORvQDCXoG/jQNOMstIivCbnzpJIi8nJCkzyIVeMpCTwmO4SEiCwjrflzeHaF5SHMnolHTFFEYVW9lDqACpfOsePrgBAAA=) format('woff2');}
+    text { font-family: 'JetBrains Mono', ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace; }
+    .lnk4-lbl { font-size: 15px; font-weight: 700; fill: #FBF3EC; }
+    .lnk4-sub { font-size: 11px; fill: #A98F8B; }
+    .lnk4-q { transform-box: fill-box; transform-origin: center; }
+    @keyframes lnk4-in { 0%, 6% { opacity: 0; transform: translateX(-5px); } 16%, 88% { opacity: 1; transform: translateX(0); } 95%, 100% { opacity: 0; } }
+    .lnk4-body { animation: lnk4-in 12.1s ease-in-out infinite; }
+    @keyframes lnk4-q0{0%,4%{opacity:0.2;transform:scale(0.6);}12%,88%{opacity:1;transform:scale(1);}95%,100%{opacity:0.2;}}.lnk4-q0{animation:lnk4-q0 12.1s ease-in-out infinite;}
+    @keyframes lnk4-q1{0%,8%{opacity:0.2;transform:scale(0.6);}16%,88%{opacity:1;transform:scale(1);}95%,100%{opacity:0.2;}}.lnk4-q1{animation:lnk4-q1 12.1s ease-in-out infinite;}
+    @keyframes lnk4-q2{0%,12%{opacity:0.2;transform:scale(0.6);}20%,88%{opacity:1;transform:scale(1);}95%,100%{opacity:0.2;}}.lnk4-q2{animation:lnk4-q2 12.1s ease-in-out infinite;}
+    @keyframes lnk4-q3{0%,16%{opacity:0.2;transform:scale(0.6);}24%,88%{opacity:1;transform:scale(1);}95%,100%{opacity:0.2;}}.lnk4-q3{animation:lnk4-q3 12.1s ease-in-out infinite;}
+  
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+    }
+  </style>
+
+  <rect x="0.75" y="0.75" width="300.5" height="90.5" rx="14" fill="#140A0B" stroke="#2E1A1C" stroke-width="1.5"/>
+
+  <g class="lnk4-body">
+    <rect x="20" y="23" width="46" height="46" rx="10" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+    <g transform="translate(31 34) scale(1)" fill="none" stroke="#FBF3EC" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="9"/>
+        <path d="M3 12h18"/>
+        <ellipse cx="12" cy="12" rx="4.2" ry="9"/>
+      </g>
+    <text x="80" y="42" class="lnk4-lbl">Portfolio</text>
+    <text x="80" y="61" class="lnk4-sub">Angular Portfolio</text>
+  </g>
+
+  <rect class="lnk4-q lnk4-q0" x="280" y="22" width="6" height="6" rx="1.4" fill="#5A0D12"/>
+  <rect class="lnk4-q lnk4-q1" x="271" y="22" width="6" height="6" rx="1.4" fill="#9A1218"/>
+  <rect class="lnk4-q lnk4-q2" x="280" y="31" width="6" height="6" rx="1.4" fill="#E1141A"/>
+  <rect class="lnk4-q lnk4-q3" x="271" y="31" width="6" height="6" rx="1.4" fill="#FF5A5E"/>
+
+</svg>
