@@ -37,13 +37,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Wasim-Afreeth-Z"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg"><img alt="GitHub: @Wasim-Afreeth-Z" src="profile/cards/link-1-light.svg" width="23%"></picture></a>
+  <a href="https://github.com/Wasim-Afreeth-Z"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg"><img alt="GitHub: @Wasim-Afreeth-Z" src="profile/cards/link-1-light.svg" width="31%"></picture></a>
   &nbsp;
-  <a href="https://www.linkedin.com/in/wasim-afreeth-z-347528268"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg"><img alt="LinkedIn: wasim-afreeth-z" src="profile/cards/link-2-light.svg" width="23%"></picture></a>
+  <a href="https://www.linkedin.com/in/wasim-afreeth-z-347528268"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg"><img alt="LinkedIn: wasim-afreeth-z" src="profile/cards/link-2-light.svg" width="31%"></picture></a>
   &nbsp;
-  <a href="mailto:wasimafreeth36@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg"><img alt="Email: wasimafreeth36@gmail.com" src="profile/cards/link-3-light.svg" width="23%"></picture></a>
-  &nbsp;
-  <a href="https://e-commerce-website-fullstack.netlify.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-4-dark.svg"><img alt="Live Demo: E-commerce App" src="profile/cards/link-4-light.svg" width="23%"></picture></a>
+  <a href="mailto:wasimafreeth36@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg"><img alt="Email: wasimafreeth36@gmail.com" src="profile/cards/link-3-light.svg" width="31%"></picture></a>
 </p>
 
 <p align="center">

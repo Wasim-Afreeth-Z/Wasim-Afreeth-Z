@@ -1716,10 +1716,11 @@ function generateReadme(config) {
     return pic;
   });
 
+  const linkWidth = config.links.length === 4 ? '23%' : config.links.length === 3 ? '31%' : config.links.length === 2 ? '48%' : '100%';
   const linkCards = config.links.map((l, idx) => {
     const slug = `link-${idx + 1}`;
     const alt = `${l.label}: ${l.sublabel}`;
-    return `<a href="${esc(l.url)}">${pictureTag(slug, alt, '23%')}</a>`;
+    return `<a href="${esc(l.url)}">${pictureTag(slug, alt, linkWidth)}</a>`;
   });
 
   return `<p align="center">

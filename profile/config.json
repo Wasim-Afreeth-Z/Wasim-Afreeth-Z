@@ -100,12 +100,6 @@
       "sublabel": "wasimafreeth36@gmail.com",
       "url": "mailto:wasimafreeth36@gmail.com",
       "icon": "gmail"
-    },
-    {
-      "label": "Live Demo",
-      "sublabel": "E-commerce App",
-      "url": "https://e-commerce-website-fullstack.netlify.app/",
-      "icon": "globe"
     }
   ],
   "colors": {
