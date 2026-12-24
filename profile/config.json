@@ -51,7 +51,7 @@
     {
       "name": "Event Management Application",
       "url": "",
-      "urlLabel": "repo not linked",
+      "urlLabel": "",
       "description": "Event management application with event creation, ticket booking, real-time seat selection, and seat allocation.",
       "language": "TypeScript",
       "tags": ["Angular", "Node.js", "MySQL"]
@@ -59,7 +59,7 @@
     {
       "name": "School Management System",
       "url": "",
-      "urlLabel": "repo not linked",
+      "urlLabel": "",
       "description": "School management platform with student records, attendance, class schedules, curriculum management, and automated teacher substitution.",
       "language": "TypeScript",
       "tags": ["Angular", "Node.js", "MySQL"]

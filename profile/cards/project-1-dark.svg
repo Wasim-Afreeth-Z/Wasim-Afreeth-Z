@@ -7,7 +7,7 @@
 @font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAAAX0ABAAAAAAC2QAAAWYAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGigbHhxaBmA/U1RBVEwAgQwRCAqKLIgoCyoAATYCJANQBCAFhCYHIAwHGx4JyJ6DcUNfYjGVIZaoM8XyudMRUDatntk17RwhRY98BCyl8gNxCiiXPycmDdlZszlIm5y0PCEQN+bLqMyiO+grNP33PwAs3/wvLDsbU/vXsnHEwlfWibICQsXgygMWam6yduCZFXA8CbXUyAnntrjtiogPlcZDofEDBbQBRLmgUVBIgrbaCTooBwko9NEMOukUsRrky6EGBBSmYKJ1nA9vsacioBThogtEMCh8YQYn7BS2bHeGQD4CgRxAY7FeFPLT87ggVtURK3EB4Mx4/7AMFuaASBNHPDj0jBMAcLsBMtm//7+KcacwZgCAbvvgDeKwuI4BcjYoRnTBaEjb/vW+FIRPMxdC7QVdZMsEMXQwIZ4q1McqcQEQvwdQzNBlqM0kjgOAXv5alsIA8zgk7JzcvPxiUjI1wLjQFWo/e1qLR93lTne43W2u5G52UwEU1MSnfW7rQmHEwd2AcCMReoAOD22LPi3WCPq6AUY+trGpTd++Ra29CtvaFbYf0a2ytL5dVdvitDwtLeYVFy0umnfncq/rF/uknLbaIOr8sDT3ljtdL93rryvKi1B+w+Hov6Bw0S1LeeZWlmvulIKa54vKsz0K+H6p+TWxCMXo0uK85pUQikpV6bmVleXXQyirkbnFrT0pL1J6aeSF/mnxVS35Gm1A8jO9k4tD+eVh4flzIZpoDWH+rL6iYmpYnVFJm/JaZlHzQjA0E7cJKStC25i0nVebF/JSS0onKUgjygvj4pNSfaIwFln5waJyv26Ibcb8OkA360LxiCtLr746b0373IXRiq5DR0dHFhqmAb62lcOYk4u8XBFLKUnL0sIbnve8dq+3qWjJ5qNfQrk1NbcoVQe/Xbvj8bdKw5/94P/sTO35/p+3tz9nIL1U2goWvP3o1tlf6kP1y7O3grG3rz7lizvf6tNn7coTv7j67b2fTKpLN+wtNk636xMuPadgXeOeuv3T/vq+ae5Kg1gR1DmPDPdMDfaqpFvzzz5osrlTLm16C1U9MW3g0S0kk+xnHeraGDJcDIaauBuIcYp5lDXT5iO4vm0B2uKjfREEu4gfwy9hSKRvB23x4QAYaOKuJ8eo+aPzMygvyeV4Ci/vVHVPbB3tmwpuKznlkLqK3TpuHhnZMV7zJ7juoQ139V3u6oU8vZ+yzhGy1I64PUiZVjX+LE+baL6jXaowRVXNInycwvkIMkpQxCgQ7/p24n3x/q+e7rJ7mrx/UE6+fbZzbE8ro/VhHDHMI6yBhqb3DiC8aTnju3LJfnxSNH8vcmvTzrraE803jbc276irC7MXAWcP2+pnNLOlIo6CCpr8O8wYOTzEI/Sgv5G7jhijmIeZVI0jXJ67QJ4/gtzuEFa7xmHSjaFp8jCRAeKH1g9tbP700+1NVc44dWFujFWBj7GVn8H61JK198Y1XREdcZTQIcN6/CiuB75z9TpJ+YX4NdeO3bSw85UOU/CLcb8fHrrbd/aJskkn/N866a6XnaC/3PWGTn/TFf4axGEKUK9zp/xAcDvOAuK4rNK8D4Q4Lf8375+ey8vm/NaYZV/COy/fe2O819sv/vzXnFr/aMq+Fs2tEBCs7rigg/R/x2VAnHyXqGdUoR30+DE8F/iiYmgCAiQObgz90F0GeFukru6MRg+r3+pumYikIhPyJlR9mDODPn4xo0ZVZmaag8zcMBSzTi9cRr0hGEKBNrox6zWqMttro/iZHRTiAlFhdhECKXYhfk46bn5ePilCbilMCXZ+EUkSURFRg5iiQly03BKS/OC4YJghGBQ60QXLBHhw6MZPEmKa3NBAp758P0tUzBaJqxRhGMSPwNQ1cE/jgBG5RFwMcHNOjcxL46JPVGKQrWdJNd05JmnCsGFe/s7xpTkMcYoKG95gqcNXTPbK4qhWCwYIGh8PtZ9fAgAA) format('woff2');}
     text { font-family: 'JetBrains Mono', ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace; }
     .pr1-name { font-size: 16px; font-weight: 700; fill: #FBF3EC; }
-    .pr1-badge { font-size: 10.5px; fill: #A98F8B; }
+    
     .pr1-desc { font-size: 13px; fill: #A98F8B; }
     .pr1-lang { font-size: 12px; fill: #FBF3EC; }
     .pr1-tag { font-size: 11px; fill: #A98F8B; }
@@ -59,9 +59,7 @@
     <!-- Title -->
     <text x="62" y="46" class="pr1-name">Event Management Application</text>
 
-    <!-- Link / status badge -->
-    <rect x="482" y="29" width="120" height="24" rx="6" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
-    <text x="542" y="45" text-anchor="middle" class="pr1-badge">repo not linked</text>
+    
 
     <line x1="28" y1="68" x2="602" y2="68" stroke="#2E1A1C" stroke-width="1"/>
 

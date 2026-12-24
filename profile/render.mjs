@@ -1460,7 +1460,8 @@ async function renderProjectCard(config, theme, palette, project, index, data) {
     : project.description;
 
   const descLines = wrapText(descText, 64).slice(0, 3);
-  const linkBadge = project.url ? `${project.urlLabel || 'open'} ↗` : (project.urlLabel || 'repo not linked');
+  const hasLink = Boolean(project.url);
+  const linkBadge = hasLink ? `${project.urlLabel || 'open'} ↗` : '';
 
   const langDotColor = palette.squares[project.isMoreCard ? 2 : 3 + (index % 2)];
 
@@ -1502,13 +1503,16 @@ async function renderProjectCard(config, theme, palette, project, index, data) {
     );
   }
 
-  const regParts = [linkBadge, ...descLines, project.language, ...(project.tags || [])];
+  const regParts = [...(hasLink ? [linkBadge] : []), ...descLines, project.language, ...(project.tags || [])];
   const boldParts = [project.name];
   const fontCSS = await buildFontFaceCSS(regParts.join(''), boldParts.join(''));
 
-  const badgeW = Math.round(linkBadge.length * 6.8 + 18);
-  // Reserve space for the right badge so project titles don't collide
-  const titleText = project.name;
+  const badgeW = hasLink ? Math.round(linkBadge.length * 6.8 + 18) : 0;
+  const badgeSvg = hasLink
+    ? `<!-- Link badge -->
+    <rect x="${W - 28 - badgeW}" y="29" width="${badgeW}" height="24" rx="6" fill="${palette.badgeBg}" stroke="${palette.accent}" stroke-width="1"/>
+    <text x="${W - 28 - badgeW / 2}" y="45" text-anchor="middle" class="${pfx}-badge">${esc(linkBadge)}</text>`
+    : '';
 
   const body = `
   <rect x="0.75" y="0.75" width="${W - 1.5}" height="${H - 1.5}" rx="16" fill="${palette.card}" stroke="${palette.border}" stroke-width="1.5"/>
@@ -1523,9 +1527,7 @@ async function renderProjectCard(config, theme, palette, project, index, data) {
     <!-- Title -->
     <text x="62" y="46" class="${pfx}-name">${esc(project.name)}</text>
 
-    <!-- Link / status badge -->
-    <rect x="${W - 28 - badgeW}" y="29" width="${badgeW}" height="24" rx="6" fill="${palette.badgeBg}" stroke="${project.url ? palette.accent : palette.border}" stroke-width="1"/>
-    <text x="${W - 28 - badgeW / 2}" y="45" text-anchor="middle" class="${pfx}-badge">${esc(linkBadge)}</text>
+    ${badgeSvg}
 
     <line x1="28" y1="68" x2="${W - 28}" y2="68" stroke="${palette.border}" stroke-width="1"/>
 
@@ -1546,7 +1548,7 @@ async function renderProjectCard(config, theme, palette, project, index, data) {
     ${fontCSS}
     text { font-family: 'JetBrains Mono', ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace; }
     .${pfx}-name { font-size: 16px; font-weight: 700; fill: ${palette.text}; }
-    .${pfx}-badge { font-size: 10.5px; fill: ${project.url ? palette.text : palette.secondary}; }
+    ${hasLink ? `.${pfx}-badge { font-size: 10.5px; fill: ${palette.text}; }` : ''}
     .${pfx}-desc { font-size: 13px; fill: ${palette.secondary}; }
     .${pfx}-lang { font-size: 12px; fill: ${palette.text}; }
     .${pfx}-tag { font-size: 11px; fill: ${palette.secondary}; }

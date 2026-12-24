@@ -59,7 +59,7 @@
     <!-- Title -->
     <text x="62" y="46" class="pr3-name">E-commerce Website</text>
 
-    <!-- Link / status badge -->
+    <!-- Link badge -->
     <rect x="509" y="29" width="93" height="24" rx="6" fill="#24100F" stroke="#E1141A" stroke-width="1"/>
     <text x="555.5" y="45" text-anchor="middle" class="pr3-badge">live demo ↗</text>
 
