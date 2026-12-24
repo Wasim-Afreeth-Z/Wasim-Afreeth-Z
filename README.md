@@ -43,7 +43,7 @@
   &nbsp;
   <a href="mailto:wasimafreeth36@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Wasim-Afreeth-Z/Wasim-Afreeth-Z/main/profile/cards/link-3-dark.svg?v=37de5c0d"><img alt="Email: wasimafreeth36@gmail.com" src="https://raw.githubusercontent.com/Wasim-Afreeth-Z/Wasim-Afreeth-Z/main/profile/cards/link-3-light.svg?v=916aab96" width="23%"></picture></a>
   &nbsp;
-  <a href="https://wasim-portfolio-multipage-angular.netlify.app/home" target="_blank" rel="noopener noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Wasim-Afreeth-Z/Wasim-Afreeth-Z/main/profile/cards/link-4-dark.svg?v=e4c723a3"><img alt="Portfolio: Angular Portfolio" src="https://raw.githubusercontent.com/Wasim-Afreeth-Z/Wasim-Afreeth-Z/main/profile/cards/link-4-light.svg?v=60d03b00" width="23%"></picture></a>
+  <a href="https://wasim-portfolio-multipage-angular.netlify.app/" target="_blank" rel="noopener noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Wasim-Afreeth-Z/Wasim-Afreeth-Z/main/profile/cards/link-4-dark.svg?v=e4c723a3"><img alt="Portfolio: Angular Portfolio" src="https://raw.githubusercontent.com/Wasim-Afreeth-Z/Wasim-Afreeth-Z/main/profile/cards/link-4-light.svg?v=60d03b00" width="23%"></picture></a>
 </p>
 
 <p align="center">
