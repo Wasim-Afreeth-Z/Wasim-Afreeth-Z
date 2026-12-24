@@ -1,5 +1,5 @@
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Wasim-Afreeth-Z/Wasim-Afreeth-Z/main/profile/cards/header-dark.svg?v=1fab5811"><img alt="Wasim — Full Stack Developer who builds responsive and scalable web applications using Angular, Node.js, Express.js, and MySQL. (Chennai, India)" src="https://raw.githubusercontent.com/Wasim-Afreeth-Z/Wasim-Afreeth-Z/main/profile/cards/header-light.svg?v=ce186fdb" width="100%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Wasim-Afreeth-Z/Wasim-Afreeth-Z/main/profile/cards/header-dark.svg?v=7ba5127a"><img alt="Wasim — Full Stack Developer who builds responsive and scalable web applications using Angular, Node.js, Express.js, and MySQL. (Chennai, Tamil Nadu, India)" src="https://raw.githubusercontent.com/Wasim-Afreeth-Z/Wasim-Afreeth-Z/main/profile/cards/header-light.svg?v=48b0a3c1" width="100%"></picture>
 </p>
 
 <p align="center">
