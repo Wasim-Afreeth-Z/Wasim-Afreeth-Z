@@ -1,0 +1,135 @@
+{
+  "username": "Wasim-Afreeth-Z",
+  "name": "Wasim",
+  "role": "Full Stack Developer who builds responsive and scalable web applications using Angular, Node.js, Express.js, and MySQL.",
+  "location": "Chennai, India",
+  "photo": "profile/assets/avatar.jpg",
+  "photoCrop": {
+    "gravity": "attention",
+    "size": 40
+  },
+  "about": [
+    {
+      "prefix": "building:",
+      "message": "Developing and enhancing a School Management System with student records, attendance, curriculum management, class schedules, and automated teacher substitution.",
+      "date": "Present"
+    },
+    {
+      "prefix": "learning:",
+      "message": "Exploring Generative AI, AI Agents, Model Context Protocol (MCP), and advanced full-stack development.",
+      "date": "Ongoing"
+    },
+    {
+      "prefix": "shipped:",
+      "message": "Built Event Management, School Management, and E-commerce applications with responsive UI, API integrations, and database functionality.",
+      "date": "Shipped"
+    },
+    {
+      "prefix": "started:",
+      "message": "Started my professional development journey in September 2024 as a Full Stack Intern at Ahsan Solutions Pvt Ltd.",
+      "date": "Sep 2024"
+    }
+  ],
+  "stack": [
+    { "name": "HTML5", "icon": "html5" },
+    { "name": "CSS3", "icon": "css" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "Angular", "icon": "angular" },
+    { "name": "Tailwind CSS", "icon": "tailwindcss" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "Express.js", "icon": "express" },
+    { "name": "MySQL", "icon": "mysql" },
+    { "name": "REST APIs", "icon": "restapi" },
+    { "name": "Git", "icon": "git" },
+    { "name": "GitHub", "icon": "github" },
+    { "name": "Postman", "icon": "postman" },
+    { "name": "Visual Studio", "icon": "visualstudio" },
+    { "name": "Antigravity", "icon": "antigravity" }
+  ],
+  "projects": [
+    {
+      "name": "Event Management Application",
+      "url": "",
+      "urlLabel": "repo not linked",
+      "description": "Event management application with event creation, ticket booking, real-time seat selection, and seat allocation.",
+      "language": "TypeScript",
+      "tags": ["Angular", "Node.js", "MySQL"]
+    },
+    {
+      "name": "School Management System",
+      "url": "",
+      "urlLabel": "repo not linked",
+      "description": "School management platform with student records, attendance, class schedules, curriculum management, and automated teacher substitution.",
+      "language": "TypeScript",
+      "tags": ["Angular", "Node.js", "MySQL"]
+    },
+    {
+      "name": "E-commerce Website",
+      "url": "https://e-commerce-website-fullstack.netlify.app/",
+      "urlLabel": "live demo",
+      "description": "E-commerce platform with authentication, cart management, product search, filtering, and admin product and order management.",
+      "language": "JavaScript",
+      "tags": ["Angular", "Express.js", "MySQL"]
+    },
+    {
+      "name": "More on GitHub",
+      "url": "https://github.com/Wasim-Afreeth-Z?tab=repositories",
+      "urlLabel": "repositories",
+      "description": "Browse all public repositories, experiments, and source code on my GitHub profile.",
+      "language": "GitHub",
+      "tags": ["Open Source", "Repositories"],
+      "isMoreCard": true
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "sublabel": "@Wasim-Afreeth-Z",
+      "url": "https://github.com/Wasim-Afreeth-Z",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "sublabel": "wasim-afreeth-z",
+      "url": "https://www.linkedin.com/in/wasim-afreeth-z-347528268",
+      "icon": "linkedin"
+    },
+    {
+      "label": "Email",
+      "sublabel": "wasimafreeth36@gmail.com",
+      "url": "mailto:wasimafreeth36@gmail.com",
+      "icon": "gmail"
+    },
+    {
+      "label": "Live Demo",
+      "sublabel": "E-commerce App",
+      "url": "https://e-commerce-website-fullstack.netlify.app/",
+      "icon": "globe"
+    }
+  ],
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"],
+      "portrait": ["#F1E2DD", "#F6D5CE", "#F4AFA7", "#ED746B", "#E1141A", "#BA0E14", "#7E080C"],
+      "languages": ["#E1141A", "#9A0B10", "#F08A80", "#1E0B0C", "#7A5E5A", "#F7C6BF"],
+      "accent": "#E1141A",
+      "badgeBg": "#F1E2DD"
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"],
+      "portrait": ["#24100F", "#4A0B10", "#780F16", "#AE1219", "#E1141A", "#F45357", "#FF9E9B"],
+      "languages": ["#E1141A", "#FF5A5E", "#9A1218", "#FBF3EC", "#A98F8B", "#5A0D12"],
+      "accent": "#E1141A",
+      "badgeBg": "#24100F"
+    }
+  }
+}

@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="226" viewBox="0 0 630 226" role="img" aria-label="E-commerce Website — E-commerce platform with authentication, cart management, product search, filtering, and admin product and order management.">
+  <title>E-commerce Website — E-commerce platform with authentication, cart management, product search, filtering, and admin product and order management.</title>
+  <style>
+
+    @font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url(data:font/woff2;base64,d09GMgABAAAAAAzYABAAAAAAGhAAAAx8AAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGkwbHhyJTAZgP1NUQVReAIEaEQgKnDiVdgtwAAE2AiQDgVwEIAWEPgcgDAcbRhWjopywaif7i4NMRAbVsDc9c4zT9OJ6608Wx/K9Wr2vCf9bc3zZ+X7RE42IFqEUzfGWXTOlXPn/4WZ/3yRQMhOhVIwtqcG6sOrdHgJUVlz431kRsy8ig7hpZsaugs8Mk6Sl4KeUaX+k83JxdUb8x8X2vX/ER3ATYHySHjaTxolEEoXYeNf/ALCFR87Nj3AgqSrO/r81087fJO/NlsEB2+ptWV5dayzPZjYwmdvbm+PNJUdMrkiusjK5ApBEUiRMX2WV7Hvf2UGyZOJMLLWU8mh98n2/KQigAgCA4YiCCALRaIjBQGK5kHjxSKIkJIUbSZeOmEyEAJybG12atAogmgzA/zUAgABcdQOERq7PP5hhA8CRjK55LU2cJTGXBOjds1vnfsNQ7+jYtR84AOIDGABJDE6lixUvUbI0Hhmy5Ci+AOk3b2aY1ONM/NVLSs0kDvupb3qpR1iUjQvMJqw6BnIzDv2Sd5lDn0ASJVI0EH+X+M4LZ+yzxDTDVKKEAIHjXHYMIUa6XH/iZA/cEsizT38z4K5ezuaXKDDNdkSZHXIVeBybHgd1Y5ujyDxyBiFaDfnHTxelOTUXoVez6cBOIZuTBLmoJiHiKG9yOon9gZKXpqFYHOsboxrdpRrqliXlPxLZXQSIIvMNIqb6Lmh4bm6h+rIGcpl0aegxkwJIBbkT9C0iPSUetwjMqF5TN6LYbL3HEERNAG7V8emmSDoiLRA9pbOqM318/IqEuTGh5zAmzpudV3kV6qRRAHEkUq64dOQvucI13xOqlK6KYJl+xcQDTk1PdCjjHWj6Q21lCYHTabxpCm1LwyTWZ6lOCpAeXiGGa9G1vfhpwxP+O/hJaZ8NKCSQvlCNLREc3ehXPQ5fifmxsDtz3XFHsguLyHbCC9hglk98Mt4Wq4wtIEAdxUifIGU2w2H6fTShg9N+sxDNKLAWY7WQGOYarzqng16Vxc3J0M0GDSdpnMAZ5IZpBmzAXvc0ALR0l6YduYEADBT7TckVW2wAOME0ev75n7D+pCltovfzB9jK7gBMNoQ4MEA8CZCNPXr2GkYAet879yMDxCtxKhNZnI2QEDBJphky+ygYpj2dvpCjS8qcrlyeTO7+YK9CZSqrPoKVg4sbgxXQSe8TwFQ6YrND2eR2utwdh/8PqeUysYhKoR12jBoBUmHJTNkyUOqJAZZqMCC5EcCHLJJtoyBoq+5nIDSYp54qqKiiK+piNkdtgyFRBMA057dBvr9IOBTVZS+WrJcqJtKT9FQe79GTuG4UT3TpyXpimTiX5knWVTlBl/dVHQ7ZUOyGoT6K2HVFdsv+7k1VdBTteZAHCkVw1Z045zSFTYMKQuyuO0dvEpMuMfkhiZMmTzqFTcga/BWshX7KYtETEjKXIs9+CU+YFyy9qoB1DiZEIS4iM3smkdnTZOttZgUVsiM3j56huDoX6pm6JENUDZbVbJTF48SKKlY1Yr13rGh+thAU2eeRbl6mCBgnnhSxK7rJpayYtFmDFCyrONTDswRA5wiKwMVQUgRJyJx4KWlYhNdsl3oXUKvKiyessEQpTUicRGvccFUzEODMok2RlijEfbYLr0V4hVVT3Qu29YRNAKJ4pA/O6VB59hE+nQlYNNmCa91xvKTUQkCYIpIjh/VWFMVvmgJyulqgcprXYNlb6t1Ik87eG5aARmhPzizBLYQYkrAFOM/TdJe4lS4WTiJ9oUjzOUFkZfBFBZ+hypbLXKOjKARsKpsEiB/NLwnmhWAwageRv9RPWRx6CkXRC17IYzHNdXuyIl6wSEicwyWHRWGBsObiCfPJpJAI5/PgPCIvB4sPWCGJmwbGwhV6dY42FGnF5BrPygp94RB9fYLzm/at+RohUILMwM7hhaSBdOcVxoBYpVOMYAZ0hvSg9i6hzWbSPKNkUFjJiMCY7mTHwhlQb0Hyw10KCkVgDhSfyp8LJ1hj5jPHYsy/sUGLn6uXsLqQAY3iMKqABMJdoZwcDao1tjA1xEnQWBEYC455iBVmegaUzI6DK1+91QjnB6P9sebQR4jCf4DU7mh98Lc9qwF1y9l3bAJUPPqNPvIVljt5/xgAaQfAFzWxlttNP8x/rEL5o2WU7Ulyu+SwlnlAU9iR3Stp3GiG0GjGd2ykYhyVo7qDoY/oz6wUaPWoR8u3G1uUh8EZpjc9HhUrpW0DlWG8T7Xu7Xw92hljesQMsQ2uEIPlWwObpocfcuBdJFI/gpjUd0vCDYzE3gkGcWWZuduhx7/VRosW6oxmNSSZdVAb/PignNKsR5a8JKGgmlWP641aeXom2lfawtqAbGtRSwp92cjfNQDCBTKoUaugPDcjC50v85gbONtbNfKS8hzwd0yoa7HdUVZUsEZe6UT1CigZo6ObDHUX+doz+X2K2cTv/EWEzAhd+txWqzIqpGU+Q5bSoEuO1ItmYFIPfOeYr2tFaKhACBUKNYHpZtZpjKsVUCmgQ0NDK4BQqG7tvYt9Ze3dBpdFV69eyLgV9B26d516epdZ5FDoCd2MOnUJhRLhcAZEOCil1O+UJ/HqZ9STePx56OX79kCmUIqQQSv5Vk5HNxpGJmEiBAmdFhGoeQTu0YuoRT7kspoXU4tbqsU6PqZezgeLtlIbU7snG0O6ujj+tgRewHTwdvMy7QtwJ6HhxPYuUVnpApdQ2LiFRbpJLNT9iEWP6D1sXSFyGAk3U1Hcha5W66BMAQnoBVbe0SFrqPA7BykQ2O0erGuEabe/o+pFdR7ZuQKMLG8SJRFZ7w9SdfX8Qu7GPNDA68Tq3CxrK1k2B9ctL+nLFKVKFA64xL2Uf9ad9ixzTbOlgjdu9zY8Gtp46RrZBwt4wFIxDTrmSLxoCibxoAd7SfKgqShFoApyqhGCU+DJq1ZhNwI+ULh7bG9KmQ3u0na+xfrSrckcBe4e+ZReP2vAcSbGq5QjJHDfYKC3mK3fDJbYaXtRZTsPj26MdAaVcrDfempM9Tx+YsuCNig9VaoSCl7ds4hcrU0zo9VDesVOn2UBXRIsIc577s0cuMISF9ZyW5rt/sJS0KtpKxuBz6XmzqXn3qOe4HU1M/JASaXj4E6Ml/bq9Aa5Ahp0jzthunYC36eiot6dFzUrD5tNGtG59eLKGBsSkbLhOV1q1RqS4x8e1ID0wQ9SfXir1qIyVV/1TI+np03bF1Q8lbqPB/qtDpyW+0736b+a3RF3OKVP962Bc+bq78aM2Ao2byWvnw0rn+j2H9DXPZDb081wHiJN8V7O8Z33es/7cs5i2UKnbEhEhlvjttx6VqNaTXeJ+hf0N1ZKFD5MmUXnS7uwmsupsU1sXIvmjy4B6jQBk3m5kASlrbmQnGXCgX7P2U/6APBa5C4ShAM43W8pubQn2ApZJ8hzPR3uKXHwM3//d+LFDQ0HzLvfBM4Hj5NnTwVBrlPwJucrXzjpC/mFT5+XfCF+70VO5sXdm19V0FPQl+yT10eyOAzIX2TlBPFyQcsOftBoSWHuBE+nYuI+krwJzbdXDJI8chJ5kKQ72eqNGRXodRpe9nE/XBWe4EyQJatPB/MO/U/mkZUhmdknrfqM4GSX+h3u7iYLvuLcYjKpvGOFYOMHrszqpXbY9lwIm/HyP/ha9KUPXR+njBuj7te0ZQVXU6BJF0NCkJk6LprWrwm3qEWEK/cyt7EQlPoso13zFhSPR7Vo7gLMCycAO6SGtcbVsgB8yPj3jx/L2+H7ewfIsa6Wlviy/uMA2v4n1Al0AgAWwEpJynXW//aQC0GCR80PKocl/yb+oTQ5OP15y7JHCAEAqyo/qFerti/R/2u0FPYKAHi8r5jz9+D/pS+/lTVpLCy9AoAdoQAACOB/BMkjERxsuRcQ9qxamhUYVpGgG5SBodAKcqEZ1Fda4IcwFK3NgnSjQUy7wkAoUFaDLL3iEx7CWvgUTcH/VRZ/PwF0W/5nOporA2x9CGuYGkO7xb8/I1oc+WdDos8l/osdAHj71wBAgGpmctjDPuzqEgYQouv6tCgAjvgDFxK3JwsZ3bWFEr9ZC2Wl9Vhok6rVAruSMlciQJXYRdYQZOTZ+HftBAfk6ag9RgcW3TDaYZUpUoFVpVo3VhW6wXTBYHXQlUNHHXSUIU+FKt21w+iiUIUuumLFsrkqKkusgmtFbnD9mrgugVDLHyyMuvHmQdsbZDiZnfTOdwyRdpWXN6YpkIKKdnTZzNXlygJxXiY16+uOrDrNu7B4cU2zm06BqVLuEN8TGy3dXalMXae9t6wG+po13NQUkv22/V8hF0BKHsj/uzwV) format('woff2');}
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url(data:font/woff2;base64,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) format('woff2');}
+    text { font-family: 'JetBrains Mono', ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace; }
+    .pr3-name { font-size: 16px; font-weight: 700; fill: #FBF3EC; }
+    .pr3-badge { font-size: 10.5px; fill: #FBF3EC; }
+    .pr3-desc { font-size: 13px; fill: #A98F8B; }
+    .pr3-lang { font-size: 12px; fill: #FBF3EC; }
+    .pr3-tag { font-size: 11px; fill: #A98F8B; }
+    @keyframes pr3-fade { 0%, 5% { opacity: 0; transform: translateY(6px); } 15%, 88% { opacity: 1; transform: translateY(0); } 95%, 100% { opacity: 0; transform: translateY(6px); } }
+    .pr3-content { animation: pr3-fade 11.5s ease-in-out infinite; }
+    @keyframes pr3-b0{0%,4%{fill:#24100F;opacity:0.45;}7.5%,88%{fill:#FF5A5E;opacity:1;}95%,100%{fill:#24100F;opacity:0.45;}}.pr3-b0{animation:pr3-b0 11.5s ease-in-out infinite;}
+    @keyframes pr3-b1{0%,4.57%{fill:#24100F;opacity:0.45;}8.07%,88%{fill:#5A0D12;opacity:1;}95%,100%{fill:#24100F;opacity:0.45;}}.pr3-b1{animation:pr3-b1 11.5s ease-in-out infinite;}
+    @keyframes pr3-b2{0%,5.14%{fill:#24100F;opacity:0.45;}8.64%,88%{fill:#9A1218;opacity:1;}95%,100%{fill:#24100F;opacity:0.45;}}.pr3-b2{animation:pr3-b2 11.5s ease-in-out infinite;}
+    @keyframes pr3-b3{0%,5.71%{fill:#24100F;opacity:0.45;}9.21%,88%{fill:#5A0D12;opacity:1;}95%,100%{fill:#24100F;opacity:0.45;}}.pr3-b3{animation:pr3-b3 11.5s ease-in-out infinite;}
+    @keyframes pr3-b4{0%,6.29%{fill:#24100F;opacity:0.45;}9.79%,88%{fill:#FF5A5E;opacity:1;}95%,100%{fill:#24100F;opacity:0.45;}}.pr3-b4{animation:pr3-b4 11.5s ease-in-out infinite;}
+    @keyframes pr3-b5{0%,6.86%{fill:#24100F;opacity:0.45;}10.36%,88%{fill:#5A0D12;opacity:1;}95%,100%{fill:#24100F;opacity:0.45;}}.pr3-b5{animation:pr3-b5 11.5s ease-in-out infinite;}
+    @keyframes pr3-b6{0%,7.43%{fill:#24100F;opacity:0.45;}10.93%,88%{fill:#9A1218;opacity:1;}95%,100%{fill:#24100F;opacity:0.45;}}.pr3-b6{animation:pr3-b6 11.5s ease-in-out infinite;}
+    @keyframes pr3-b7{0%,8%{fill:#24100F;opacity:0.45;}11.5%,88%{fill:#5A0D12;opacity:1;}95%,100%{fill:#24100F;opacity:0.45;}}.pr3-b7{animation:pr3-b7 11.5s ease-in-out infinite;}
+    @keyframes pr3-b8{0%,8.57%{fill:#24100F;opacity:0.45;}12.07%,88%{fill:#FF5A5E;opacity:1;}95%,100%{fill:#24100F;opacity:0.45;}}.pr3-b8{animation:pr3-b8 11.5s ease-in-out infinite;}
+    @keyframes pr3-b9{0%,9.14%{fill:#24100F;opacity:0.45;}12.64%,88%{fill:#5A0D12;opacity:1;}95%,100%{fill:#24100F;opacity:0.45;}}.pr3-b9{animation:pr3-b9 11.5s ease-in-out infinite;}
+    @keyframes pr3-b10{0%,9.71%{fill:#24100F;opacity:0.45;}13.21%,88%{fill:#9A1218;opacity:1;}95%,100%{fill:#24100F;opacity:0.45;}}.pr3-b10{animation:pr3-b10 11.5s ease-in-out infinite;}
+    @keyframes pr3-b11{0%,10.29%{fill:#24100F;opacity:0.45;}13.79%,88%{fill:#5A0D12;opacity:1;}95%,100%{fill:#24100F;opacity:0.45;}}.pr3-b11{animation:pr3-b11 11.5s ease-in-out infinite;}
+    @keyframes pr3-b12{0%,10.86%{fill:#24100F;opacity:0.45;}14.36%,88%{fill:#FF5A5E;opacity:1;}95%,100%{fill:#24100F;opacity:0.45;}}.pr3-b12{animation:pr3-b12 11.5s ease-in-out infinite;}
+    @keyframes pr3-b13{0%,11.43%{fill:#24100F;opacity:0.45;}14.93%,88%{fill:#5A0D12;opacity:1;}95%,100%{fill:#24100F;opacity:0.45;}}.pr3-b13{animation:pr3-b13 11.5s ease-in-out infinite;}
+    @keyframes pr3-b14{0%,12%{fill:#24100F;opacity:0.45;}15.5%,88%{fill:#9A1218;opacity:1;}95%,100%{fill:#24100F;opacity:0.45;}}.pr3-b14{animation:pr3-b14 11.5s ease-in-out infinite;}
+    @keyframes pr3-b15{0%,12.57%{fill:#24100F;opacity:0.45;}16.07%,88%{fill:#5A0D12;opacity:1;}95%,100%{fill:#24100F;opacity:0.45;}}.pr3-b15{animation:pr3-b15 11.5s ease-in-out infinite;}
+    @keyframes pr3-b16{0%,13.14%{fill:#24100F;opacity:0.45;}16.64%,88%{fill:#FF5A5E;opacity:1;}95%,100%{fill:#24100F;opacity:0.45;}}.pr3-b16{animation:pr3-b16 11.5s ease-in-out infinite;}
+    @keyframes pr3-b17{0%,13.71%{fill:#24100F;opacity:0.45;}17.21%,88%{fill:#5A0D12;opacity:1;}95%,100%{fill:#24100F;opacity:0.45;}}.pr3-b17{animation:pr3-b17 11.5s ease-in-out infinite;}
+    @keyframes pr3-b18{0%,14.29%{fill:#24100F;opacity:0.45;}17.79%,88%{fill:#9A1218;opacity:1;}95%,100%{fill:#24100F;opacity:0.45;}}.pr3-b18{animation:pr3-b18 11.5s ease-in-out infinite;}
+    @keyframes pr3-b19{0%,14.86%{fill:#24100F;opacity:0.45;}18.36%,88%{fill:#5A0D12;opacity:1;}95%,100%{fill:#24100F;opacity:0.45;}}.pr3-b19{animation:pr3-b19 11.5s ease-in-out infinite;}
+    @keyframes pr3-b20{0%,15.43%{fill:#24100F;opacity:0.45;}18.93%,88%{fill:#FF5A5E;opacity:1;}95%,100%{fill:#24100F;opacity:0.45;}}.pr3-b20{animation:pr3-b20 11.5s ease-in-out infinite;}
+    @keyframes pr3-b21{0%,16%{fill:#24100F;opacity:0.45;}19.5%,88%{fill:#5A0D12;opacity:1;}95%,100%{fill:#24100F;opacity:0.45;}}.pr3-b21{animation:pr3-b21 11.5s ease-in-out infinite;}
+    @keyframes pr3-b22{0%,16.57%{fill:#24100F;opacity:0.45;}20.07%,88%{fill:#9A1218;opacity:1;}95%,100%{fill:#24100F;opacity:0.45;}}.pr3-b22{animation:pr3-b22 11.5s ease-in-out infinite;}
+    @keyframes pr3-b23{0%,17.14%{fill:#24100F;opacity:0.45;}20.64%,88%{fill:#5A0D12;opacity:1;}95%,100%{fill:#24100F;opacity:0.45;}}.pr3-b23{animation:pr3-b23 11.5s ease-in-out infinite;}
+    @keyframes pr3-b24{0%,17.71%{fill:#24100F;opacity:0.45;}21.21%,88%{fill:#FF5A5E;opacity:1;}95%,100%{fill:#24100F;opacity:0.45;}}.pr3-b24{animation:pr3-b24 11.5s ease-in-out infinite;}
+    @keyframes pr3-b25{0%,18.29%{fill:#24100F;opacity:0.45;}21.79%,88%{fill:#5A0D12;opacity:1;}95%,100%{fill:#24100F;opacity:0.45;}}.pr3-b25{animation:pr3-b25 11.5s ease-in-out infinite;}
+    @keyframes pr3-b26{0%,18.86%{fill:#24100F;opacity:0.45;}22.36%,88%{fill:#9A1218;opacity:1;}95%,100%{fill:#24100F;opacity:0.45;}}.pr3-b26{animation:pr3-b26 11.5s ease-in-out infinite;}
+    @keyframes pr3-b27{0%,19.43%{fill:#24100F;opacity:0.45;}22.93%,88%{fill:#5A0D12;opacity:1;}95%,100%{fill:#24100F;opacity:0.45;}}.pr3-b27{animation:pr3-b27 11.5s ease-in-out infinite;}
+  
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+    }
+  </style>
+
+  <rect x="0.75" y="0.75" width="628.5" height="224.5" rx="16" fill="#140A0B" stroke="#2E1A1C" stroke-width="1.5"/>
+
+  <g class="pr3-content">
+    <!-- 2x2 pixel emblem -->
+    <rect x="28" y="31" width="9" height="9" rx="2" fill="#5A0D12"/>
+    <rect x="39" y="31" width="9" height="9" rx="2" fill="#E1141A"/>
+    <rect x="28" y="42" width="9" height="9" rx="2" fill="#9A1218"/>
+    <rect x="39" y="42" width="9" height="9" rx="2" fill="#FF5A5E"/>
+
+    <!-- Title -->
+    <text x="62" y="46" class="pr3-name">E-commerce Website</text>
+
+    <!-- Link / status badge -->
+    <rect x="509" y="29" width="93" height="24" rx="6" fill="#24100F" stroke="#E1141A" stroke-width="1"/>
+    <text x="555.5" y="45" text-anchor="middle" class="pr3-badge">live demo ↗</text>
+
+    <line x1="28" y1="68" x2="602" y2="68" stroke="#2E1A1C" stroke-width="1"/>
+
+    <!-- Description -->
+    <text x="28" y="96" class="pr3-desc">E-commerce platform with authentication, cart management,</text>
+    <text x="28" y="117" class="pr3-desc">product search, filtering, and admin product and order</text>
+    <text x="28" y="138" class="pr3-desc">management.</text>
+
+    <!-- Language + Tags -->
+    <rect x="28" y="161" width="11" height="11" rx="2.6" fill="#FF5A5E"/>
+    <text x="46" y="171" class="pr3-lang">JavaScript</text>
+    <rect x="146" y="157" width="66" height="21" rx="5" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+      <text x="179" y="171" text-anchor="middle" class="pr3-tag">Angular</text>
+    <rect x="220" y="157" width="87" height="21" rx="5" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+      <text x="263.5" y="171" text-anchor="middle" class="pr3-tag">Express.js</text>
+    <rect x="315" y="157" width="53" height="21" rx="5" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+      <text x="341.5" y="171" text-anchor="middle" class="pr3-tag">MySQL</text>
+  </g>
+
+  <!-- Animated pixel rule -->
+  <rect class="pr3-b0" x="28" y="204" width="14" height="5" rx="1.5" fill="#FF5A5E"/>
+  <rect class="pr3-b1" x="48.5" y="204" width="14" height="5" rx="1.5" fill="#5A0D12"/>
+  <rect class="pr3-b2" x="69" y="204" width="14" height="5" rx="1.5" fill="#9A1218"/>
+  <rect class="pr3-b3" x="89.5" y="204" width="14" height="5" rx="1.5" fill="#5A0D12"/>
+  <rect class="pr3-b4" x="110" y="204" width="14" height="5" rx="1.5" fill="#FF5A5E"/>
+  <rect class="pr3-b5" x="130.5" y="204" width="14" height="5" rx="1.5" fill="#5A0D12"/>
+  <rect class="pr3-b6" x="151" y="204" width="14" height="5" rx="1.5" fill="#9A1218"/>
+  <rect class="pr3-b7" x="171.5" y="204" width="14" height="5" rx="1.5" fill="#5A0D12"/>
+  <rect class="pr3-b8" x="192" y="204" width="14" height="5" rx="1.5" fill="#FF5A5E"/>
+  <rect class="pr3-b9" x="212.5" y="204" width="14" height="5" rx="1.5" fill="#5A0D12"/>
+  <rect class="pr3-b10" x="233" y="204" width="14" height="5" rx="1.5" fill="#9A1218"/>
+  <rect class="pr3-b11" x="253.5" y="204" width="14" height="5" rx="1.5" fill="#5A0D12"/>
+  <rect class="pr3-b12" x="274" y="204" width="14" height="5" rx="1.5" fill="#FF5A5E"/>
+  <rect class="pr3-b13" x="294.5" y="204" width="14" height="5" rx="1.5" fill="#5A0D12"/>
+  <rect class="pr3-b14" x="315" y="204" width="14" height="5" rx="1.5" fill="#9A1218"/>
+  <rect class="pr3-b15" x="335.5" y="204" width="14" height="5" rx="1.5" fill="#5A0D12"/>
+  <rect class="pr3-b16" x="356" y="204" width="14" height="5" rx="1.5" fill="#FF5A5E"/>
+  <rect class="pr3-b17" x="376.5" y="204" width="14" height="5" rx="1.5" fill="#5A0D12"/>
+  <rect class="pr3-b18" x="397" y="204" width="14" height="5" rx="1.5" fill="#9A1218"/>
+  <rect class="pr3-b19" x="417.5" y="204" width="14" height="5" rx="1.5" fill="#5A0D12"/>
+  <rect class="pr3-b20" x="438" y="204" width="14" height="5" rx="1.5" fill="#FF5A5E"/>
+  <rect class="pr3-b21" x="458.5" y="204" width="14" height="5" rx="1.5" fill="#5A0D12"/>
+  <rect class="pr3-b22" x="479" y="204" width="14" height="5" rx="1.5" fill="#9A1218"/>
+  <rect class="pr3-b23" x="499.5" y="204" width="14" height="5" rx="1.5" fill="#5A0D12"/>
+  <rect class="pr3-b24" x="520" y="204" width="14" height="5" rx="1.5" fill="#FF5A5E"/>
+  <rect class="pr3-b25" x="540.5" y="204" width="14" height="5" rx="1.5" fill="#5A0D12"/>
+  <rect class="pr3-b26" x="561" y="204" width="14" height="5" rx="1.5" fill="#9A1218"/>
+  <rect class="pr3-b27" x="581.5" y="204" width="14" height="5" rx="1.5" fill="#5A0D12"/>
+
+</svg>

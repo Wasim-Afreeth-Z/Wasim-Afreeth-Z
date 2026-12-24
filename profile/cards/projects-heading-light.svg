@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="88" viewBox="0 0 1280 88" role="img" aria-label="Wasim — Projects">
+  <title>Wasim — Projects</title>
+  <style>
+
+    @font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url(data:font/woff2;base64,d09GMgABAAAAAAVcABAAAAAACmwAAAUDAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGigbHhxaBmA/U1RBVF4AZBEICohEhxALJAABNgIkA0QEIAWEPgcgDAcbfAijooxOGsn+4oAnwxsZIoEhLm3jOi2MMAOBEGIvKtIMwwkYj2pgnwjvPpfe4uFrjPb+7mIikSFdwj1dQ72S8SjWyC7TNao0tf17u+ot5J5ZwI0h/nD/sMd9C7jygxFexCCCEF18Fq1tFnwG1+YRUhJLlynlvt6HBDV6C+jc1i0xqA4wJIe6n2fCAeLfH6rmZfvmOQBzoQgHMLTG+z/LfkJ7dm+gmq1NLfXqrS3AgJWoVwDrUp4FnQOL3/YNBVoDkiKEUBShqaZCc22EQEu9FQqbMEllhFgFagWBlsYQCAceJ9a4qRFIRiyYpyTE/2DWUpwVa9Z7hyAWUUMB2FwqpEB/f0lLYr8mpJ1pCTDduDwatQQNEi0U7uHaaeMA3NTfdP77/zHJrxd1/YUdfybS0PQS/UUJobmEziIwWPj25aGpMKzcwg6FtROGyhYtCynaAwQyUpTYT7qKtF4ajSBu44Rmzhj96yLNAdpLFYH+WnkEcIZM17qTsHyciRPqh/qqnqjH69HS0wEBJ/w02G7GDjYZmDwQi0GcR3egs01SGcBH9RrLAWo2VLv0Lj02WG6tM9KJxH0oiyRZ9Bkw4E+KiQSNbY9DLDOGC/8czllzgmlhp1nkEYA+Mqgi4JkTO5/SQgdTisalGXQDbuEDFLYrFOdYb1ztkaKSNOkUg8cG0OUSspNmMSEUqQMzS3kHM0rXdKcOJX064RDueo50P1KcFsX2ULf0m/UpH4vwHQY/N3sSHiwGZnmZxDR9E9w2q4RiqAGhNNEmIGEp7ViwInb2Dsr3LURsAx/Q4e3vDYvXqlJ7LaZLna2PupqZKgGOlUwaLK5h1rhg5VL+NtjFHRJaT7VoLtQ31zZ8BmWcSC+jMtM5/BKfCFvKzCSRXGjwDrtOOhuHMXU3I6T30YbdnbSY3EfOhQTIN+w86TJjBqpBOZmZGbZ0wj+FS8+k9LJydReF42uSXfZcqMW4W9uc1ELV5nC3MnUHzZrbg7cX9bf98+FY0ZSuUlDO0GKynxEzRVHw+ugJdMLF6BWyk+hkSWKR6wP6cBT26P7GJRT5+BKC2SZpeaW48Y/7H2RQfDNxHcFohZXLKqQHVFhlCQw5eDiPIUU93bSYdkJ+XYifosR2pq6mvaes9PtTeYIuSSOTKBw6Z4XWJT+GB/5XV7R+qeCvnpMnWJN0SpnKbfZASKpRioWH0eHD+PBr9FpI9e1DUMM1PsY6sZOkRJ1dtIg0/g7s5BgQBJ62dgeF+0WiflIo7WkjhUJSie9cr0Kb+N7dBN/0uLuN6nB426B2nr6oGPF4qLhI34zwoWLQVPt2bt8OLNQrRuW4lwTS2BLaeLK72jV8i43I7+HRgxMP4+kP733+1V1rkzW/RFMJBP8q35kPEP8vOUaYotEhWeEaGLALTNDnbIJiOopHO3uQ/CTAG4EOdmrurKb8n5cltLJTFqUFrvo5a0Nvr7VJW3e0WYNd2mK0gLaJnlSapkbiWwWtdd1TeGSi3Zmg5XduLx7zjBrGGiE3hTWE42XhxwkKmaLgN0VgAoszYpLaqBGj6iF+QdOGsCaY+U2YxEHTIrRo0KJZM32K8F0QaykavRQE7Q5JX7/ausTVQqPGzJt4YkBXbKoZwbgD/zZ0ZjoTfWsHPy8tY0z3rZBRE1hYxfOuKWMm9WjUKIgDR6d5NPB++2GNEo7a+NxStQiFd3WpFiAMX4y6fTJyDw==) format('woff2');}
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAAAPsABAAAAAAB+AAAAOQAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbHhwoBmA/U1RBVEwAXBEICoRog3wLFgABNgIkAxYEIAWEJgcgDAcbRAZRFPEl+3FgN3wVYQHNhcGgjCWReJDCGJpFWOoDbDjG89/v97r2uS+AKGTGJy27qq9qWZKtjqtQrRFESrBGWRX4//PsbzVIBvZLagzgpHU6nUw/wPU/e67J5ZDrD6j/AdJhH1xOf0x7ff/DF3/jtzlraxunrSEeYRRYFGCUb33MNADY5tYei/kSB+EjSjTHNUeILw8uGAWUiEERDFuVgnPhUm0rBOng/H8QDNuXh6vcG3V/iPVAGCCbuurVB33U8VUDrvP23FQVNSiGiDRe4rVDAM9tam0nZ4u0k5Rs4jz7sULt1zo2CUQMKsziYhf38S0by8GdB0MuzoSYxddEZRIgKEh/faB6oP6BQsMsnmAW3xVg3KDSb5OOQbVGredScg2a03AP3HfbddcKKUfgE5oAw2AWGMFn/Ad0gIgopUTYHI2aHr+HBocHFwcNnVxe5vAOrKzgp5aWYPjAPHZyFmr/HH5qgYPvX1zEBaEwCknBchy83eJhnFB+b47RKdRt70w5eIKmclQwjMv7pKQIe1k3d2HdpDpVs/D9S2XpibCdfc5Yr22mvkl48phsG3XMuADjhMIwvzzYaCPEg1qlTjxgI4wmmpAM6PYSFEITSIX8CNFor0YyRBPQuX7DLXuQ4EpYlrkhFGP277TtEW2R5Kbo3FU2n2ffvx2Kg400IWReKxykHerBalQI9U+4kRApCRIhklAiI9Stf7a4RLJRvU5OOUUWf8IJP/EGEa8JP9SuP7c4SNmg1mx2L59Hp/dmdmWdd5C3EXGHdEBpcI27UtobtqdUXSUWPi7JvbijJa4ttnesSSnqoSuNjl0u6NlT7EWVfUV5hx3t8e2xPd4WpazfieAt/ZD9wz6kASBACfk3GloHBsLlXwcb7wV8mb94AfBlffbTT7n06kG0X6JfgbD9cfUU5ixywV61V083s4ymPVqdWhJlQDDsqUEv9Bt2awojjjXphvDBzxti1TMogz5Ac+AodPYNQp9lRqHfrixRGDUP/QZ9gAmjhp+jSRhuYLgN8bBgDXGxG9GBYmdlw6pGYWn5DLHzGFeH4cEopcVwGdWO4jPOjuGRoUqZKpUqjVFGoDKmUUcWPG1e8UcjLu8/qcPw2sG3ijqZV3GWM7RWCLXKhPs08mE4UEawMmhMYNkwfJBb4KmQ46VBqXLlrOxqyhOGlRnBcCsXlXrJFauFeETeOaUKiO43+X9k/DMAAAA=) format('woff2');}
+    text { font-family: 'JetBrains Mono', ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace; }
+    .prh-title { font-size: 16px; font-weight: 700; fill: #1E0B0C; letter-spacing: 0.14em; }
+    .prh-sub { font-size: 12.5px; fill: #7A5E5A; }
+    .prh-dot { transform-box: fill-box; transform-origin: center; }
+    @keyframes prh-d0{0%,0%{opacity:0.25;transform:scale(0.6);}8%,88%{opacity:1;transform:scale(1);}95%,100%{opacity:0.25;}}.prh-d0{animation:prh-d0 10.5s ease-in-out infinite;}
+    @keyframes prh-d1{0%,4%{opacity:0.25;transform:scale(0.6);}12%,88%{opacity:1;transform:scale(1);}95%,100%{opacity:0.25;}}.prh-d1{animation:prh-d1 10.5s ease-in-out infinite;}
+    @keyframes prh-d2{0%,8%{opacity:0.25;transform:scale(0.6);}16%,88%{opacity:1;transform:scale(1);}95%,100%{opacity:0.25;}}.prh-d2{animation:prh-d2 10.5s ease-in-out infinite;}
+    @keyframes prh-d3{0%,12%{opacity:0.25;transform:scale(0.6);}20%,88%{opacity:1;transform:scale(1);}95%,100%{opacity:0.25;}}.prh-d3{animation:prh-d3 10.5s ease-in-out infinite;}
+    @keyframes prh-d4{0%,16%{opacity:0.25;transform:scale(0.6);}24%,88%{opacity:1;transform:scale(1);}95%,100%{opacity:0.25;}}.prh-d4{animation:prh-d4 10.5s ease-in-out infinite;}
+    @keyframes prh-d5{0%,20%{opacity:0.25;transform:scale(0.6);}28%,88%{opacity:1;transform:scale(1);}95%,100%{opacity:0.25;}}.prh-d5{animation:prh-d5 10.5s ease-in-out infinite;}
+    @keyframes prh-d6{0%,24%{opacity:0.25;transform:scale(0.6);}32%,88%{opacity:1;transform:scale(1);}95%,100%{opacity:0.25;}}.prh-d6{animation:prh-d6 10.5s ease-in-out infinite;}
+    @keyframes prh-d7{0%,28%{opacity:0.25;transform:scale(0.6);}36%,88%{opacity:1;transform:scale(1);}95%,100%{opacity:0.25;}}.prh-d7{animation:prh-d7 10.5s ease-in-out infinite;}
+  
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+    }
+  </style>
+
+  <rect x="0.75" y="0.75" width="1278.5" height="86.5" rx="16" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="1.5"/>
+  <rect x="40" y="31" width="7" height="7" rx="1.5" fill="#9A0B10"/>
+  <rect x="49" y="31" width="7" height="7" rx="1.5" fill="#F08A80"/>
+  <rect x="58" y="31" width="7" height="7" rx="1.5" fill="#F7C6BF"/>
+  <rect x="40" y="40" width="7" height="7" rx="1.5" fill="#F08A80"/>
+  <rect x="49" y="40" width="7" height="7" rx="1.5" fill="#9A0B10"/>
+  <rect x="58" y="40" width="7" height="7" rx="1.5" fill="#E1141A"/>
+  <rect x="40" y="49" width="7" height="7" rx="1.5" fill="#F7C6BF"/>
+  <rect x="49" y="49" width="7" height="7" rx="1.5" fill="#E1141A"/>
+  <rect x="58" y="49" width="7" height="7" rx="1.5" fill="#9A0B10"/>
+  <text x="82" y="49" class="prh-title">PROJECTS</text>
+  <text x="208" y="48" class="prh-sub">3 featured builds</text>
+  <rect class="prh-dot prh-d0" x="1114" y="39" width="10" height="10" rx="2.4" fill="#F7C6BF"/>
+  <rect class="prh-dot prh-d1" x="1130" y="39" width="10" height="10" rx="2.4" fill="#F08A80"/>
+  <rect class="prh-dot prh-d2" x="1146" y="39" width="10" height="10" rx="2.4" fill="#E1141A"/>
+  <rect class="prh-dot prh-d3" x="1162" y="39" width="10" height="10" rx="2.4" fill="#9A0B10"/>
+  <rect class="prh-dot prh-d4" x="1178" y="39" width="10" height="10" rx="2.4" fill="#F7C6BF"/>
+  <rect class="prh-dot prh-d5" x="1194" y="39" width="10" height="10" rx="2.4" fill="#F08A80"/>
+  <rect class="prh-dot prh-d6" x="1210" y="39" width="10" height="10" rx="2.4" fill="#E1141A"/>
+  <rect class="prh-dot prh-d7" x="1226" y="39" width="10" height="10" rx="2.4" fill="#9A0B10"/>
+
+</svg>

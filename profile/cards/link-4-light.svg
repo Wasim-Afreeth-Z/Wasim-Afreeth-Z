@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="302" height="92" viewBox="0 0 302 92" role="img" aria-label="Live Demo — E-commerce App">
+  <title>Live Demo — E-commerce App</title>
+  <style>
+
+    @font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url(data:font/woff2;base64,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) format('woff2');}
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAAAQQABAAAAAACEgAAAO0AAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiIbHhxaBmA/U1RBVEwAbBEICoRkg3ILGgABNgIkAzAEIAWEJgcgDAcbogbIngXl2LEacpVNTs8qk36YEVS6qqzW7MSsNMeMD8QusMVgESyE/0BHZD6hd3H6v7X2FzFd1E7UUVnR4e3NIdrESiJEy1oiiZKt/wHyYfd/WSHf/7mm3qe7E75Fgg9nuDeKogs9XheubUAjj0xqHtjACnCCN9buxEA+WysJ1AEh1AQjwdMCud46EIuXRjJQogIlGCEmc8l7P3n1JpahCrF5Y5iEMkqCFYlx9XXbIpTsTlZSqHmqkmgPr6TtqUkD6cG0HVgF28deqpgPEo085XCulQsBvKS/vez8hUNk52N0fyBePHuUNDSdQH+FXsppJHSWh8HybruMxQSuuHlTJNoJnRXIhBTtAQIJopqaSNtB+gMkZOgsX6CzAtuBjmrkS/rziKBwJMheCfwL5S+afewFz3rG054qeKeGKGkH6qA7UOBdHKr37wxAElJJuLiE2L2eV3vm+fCOVW3qRUPx0OHD0v2HDuVbi4d+jOyBH/K8p2GljQMPHjkS8cDRo8NOdfd/T0K/7FUcOrQr3F4Pfse2IoosjzapMN+lGP7AjxOtJhbdM5Upzx54J3/wrQw7aljMoUNbH/oxhG77p9pb7Hj6vR7PvtprV/nuq25a4oHW4qFm9zetOnF85dV6M+Wr9Zpp0RBaVlZ0P1M6aH6m7gbmxD2X6jCMNy69TGvYcN4smL7BaH1euvKg7fSQ6Ug/ahGOK5feman3dBlXdLpTY+N3WH3j66I3b+j39M6NNEPpUCMxdtrI+LTfmuh9E1OOqc1h58O1L/S6t7npvvcLO1/ofU9zs0SqGVVbeqnGsOG6WhhpIOvzUxXceY1QjKhqnedqyiWqmZz2avKt8PXhkPsvX3PfbuLC/10aO38cYuyBoR8PGPAyNH5ZGqoQVUXHsmMZrAZpbNbRHkIgTa10eb/Tu/vazf6/lmU/wckf3ngGLH/iu38+u+yXdmW/CFUJBF+ASdtHsAsdiiB4rnrabklCGBjwKUZITRuGfIATP4b4E2o+VE3Dq2USCg/KRKURTc6V/NDbJz+paeJnprrgVwy1wW/Qk49XNVivXFDXlV9V08Rvpy7nRu2VYSNEskkWhG0ScbbNo3AYLCyEgrkoNnFkWVGIDJnggoh2zKEosjiIjKQySWXGzEqa5ChpnltiZiEu5hNJOPf9k92QXYeUt3hIKtMhS8q0gMrjhockKBAeZRtGcsrBWIiC/9UwFobtyjKZMoXBwVg5WyZtQyRTttCpN1pG5PPUK6MCQvinUX6VRwAAAAA=) format('woff2');}
+    text { font-family: 'JetBrains Mono', ui-monospace, 'Cascadia Mono', 'SFMono-Regular', Menlo, Consolas, monospace; }
+    .lnk4-lbl { font-size: 15px; font-weight: 700; fill: #1E0B0C; }
+    .lnk4-sub { font-size: 11px; fill: #7A5E5A; }
+    .lnk4-q { transform-box: fill-box; transform-origin: center; }
+    @keyframes lnk4-in { 0%, 6% { opacity: 0; transform: translateX(-5px); } 16%, 88% { opacity: 1; transform: translateX(0); } 95%, 100% { opacity: 0; } }
+    .lnk4-body { animation: lnk4-in 12.1s ease-in-out infinite; }
+    @keyframes lnk4-q0{0%,4%{opacity:0.2;transform:scale(0.6);}12%,88%{opacity:1;transform:scale(1);}95%,100%{opacity:0.2;}}.lnk4-q0{animation:lnk4-q0 12.1s ease-in-out infinite;}
+    @keyframes lnk4-q1{0%,8%{opacity:0.2;transform:scale(0.6);}16%,88%{opacity:1;transform:scale(1);}95%,100%{opacity:0.2;}}.lnk4-q1{animation:lnk4-q1 12.1s ease-in-out infinite;}
+    @keyframes lnk4-q2{0%,12%{opacity:0.2;transform:scale(0.6);}20%,88%{opacity:1;transform:scale(1);}95%,100%{opacity:0.2;}}.lnk4-q2{animation:lnk4-q2 12.1s ease-in-out infinite;}
+    @keyframes lnk4-q3{0%,16%{opacity:0.2;transform:scale(0.6);}24%,88%{opacity:1;transform:scale(1);}95%,100%{opacity:0.2;}}.lnk4-q3{animation:lnk4-q3 12.1s ease-in-out infinite;}
+  
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+    }
+  </style>
+
+  <rect x="0.75" y="0.75" width="300.5" height="90.5" rx="14" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="1.5"/>
+
+  <g class="lnk4-body">
+    <rect x="20" y="23" width="46" height="46" rx="10" fill="#F1E2DD" stroke="#EAD3CC" stroke-width="1"/>
+    <g transform="translate(31 34) scale(1)" fill="none" stroke="#1E0B0C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="9"/>
+        <path d="M3 12h18"/>
+        <ellipse cx="12" cy="12" rx="4.2" ry="9"/>
+      </g>
+    <text x="80" y="42" class="lnk4-lbl">Live Demo</text>
+    <text x="80" y="61" class="lnk4-sub">E-commerce App</text>
+  </g>
+
+  <rect class="lnk4-q lnk4-q0" x="280" y="22" width="6" height="6" rx="1.4" fill="#F7C6BF"/>
+  <rect class="lnk4-q lnk4-q1" x="271" y="22" width="6" height="6" rx="1.4" fill="#F08A80"/>
+  <rect class="lnk4-q lnk4-q2" x="280" y="31" width="6" height="6" rx="1.4" fill="#E1141A"/>
+  <rect class="lnk4-q lnk4-q3" x="271" y="31" width="6" height="6" rx="1.4" fill="#9A0B10"/>
+
+</svg>
