@@ -187,7 +187,7 @@
       const img = (name, alt) =>
         `<img src="/profile/cards/${name}-${theme}.svg${q}" alt="${alt}" />`;
       const maybeLink = (url, html) =>
-        url ? `<a href="${url}" target="_blank" rel="noreferrer">${html}</a>` : html;
+        url ? `<a href="${url}" target="_blank" rel="noopener noreferrer">${html}</a>` : html;
 
       return `
         <p>${img('header', 'Header')}</p>

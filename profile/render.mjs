@@ -1711,7 +1711,8 @@ function generateReadme(config) {
     const alt = `${p.name} — ${p.description}`;
     const pic = pictureTag(slug, alt, '49%');
     if (p.url) {
-      return `<a href="${esc(p.url)}">${pic}</a>`;
+      const attrs = /^https?:\/\//i.test(p.url) ? ' target="_blank" rel="noopener noreferrer"' : '';
+      return `<a href="${esc(p.url)}"${attrs}>${pic}</a>`;
     }
     return pic;
   });
@@ -1720,7 +1721,8 @@ function generateReadme(config) {
   const linkCards = config.links.map((l, idx) => {
     const slug = `link-${idx + 1}`;
     const alt = `${l.label}: ${l.sublabel}`;
-    return `<a href="${esc(l.url)}">${pictureTag(slug, alt, linkWidth)}</a>`;
+    const attrs = /^https?:\/\//i.test(l.url) ? ' target="_blank" rel="noopener noreferrer"' : '';
+    return `<a href="${esc(l.url)}"${attrs}>${pictureTag(slug, alt, linkWidth)}</a>`;
   });
 
   return `<p align="center">

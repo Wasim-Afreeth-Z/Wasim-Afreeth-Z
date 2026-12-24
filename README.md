@@ -31,15 +31,15 @@
 </p>
 
 <p align="center">
-  <a href="https://e-commerce-website-fullstack.netlify.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><img alt="E-commerce Website — E-commerce platform with authentication, cart management, product search, filtering, and admin product and order management." src="profile/cards/project-3-light.svg" width="49%"></picture></a>
+  <a href="https://e-commerce-website-fullstack.netlify.app/" target="_blank" rel="noopener noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><img alt="E-commerce Website — E-commerce platform with authentication, cart management, product search, filtering, and admin product and order management." src="profile/cards/project-3-light.svg" width="49%"></picture></a>
   &nbsp;
-  <a href="https://github.com/Wasim-Afreeth-Z?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg"><img alt="More on GitHub — Browse all public repositories, experiments, and source code on my GitHub profile." src="profile/cards/project-4-light.svg" width="49%"></picture></a>
+  <a href="https://github.com/Wasim-Afreeth-Z?tab=repositories" target="_blank" rel="noopener noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg"><img alt="More on GitHub — Browse all public repositories, experiments, and source code on my GitHub profile." src="profile/cards/project-4-light.svg" width="49%"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/Wasim-Afreeth-Z"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg"><img alt="GitHub: @Wasim-Afreeth-Z" src="profile/cards/link-1-light.svg" width="31%"></picture></a>
+  <a href="https://github.com/Wasim-Afreeth-Z" target="_blank" rel="noopener noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg"><img alt="GitHub: @Wasim-Afreeth-Z" src="profile/cards/link-1-light.svg" width="31%"></picture></a>
   &nbsp;
-  <a href="https://www.linkedin.com/in/wasim-afreeth-z-347528268"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg"><img alt="LinkedIn: wasim-afreeth-z" src="profile/cards/link-2-light.svg" width="31%"></picture></a>
+  <a href="https://www.linkedin.com/in/wasim-afreeth-z-347528268" target="_blank" rel="noopener noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg"><img alt="LinkedIn: wasim-afreeth-z" src="profile/cards/link-2-light.svg" width="31%"></picture></a>
   &nbsp;
   <a href="mailto:wasimafreeth36@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg"><img alt="Email: wasimafreeth36@gmail.com" src="profile/cards/link-3-light.svg" width="31%"></picture></a>
 </p>
