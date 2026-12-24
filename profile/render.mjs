@@ -1701,15 +1701,20 @@ async function renderFooter(config, theme, palette) {
 // README.md generator (<picture> with prefers-color-scheme)
 // ---------------------------------------------------------------------------
 
-function pictureTag(name, alt, width) {
-  return `<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/${name}-dark.svg"><img alt="${esc(alt)}" src="profile/cards/${name}-light.svg" width="${width}"></picture>`;
+function pictureTag(config, name, alt, width, cardHashes) {
+  const base = `https://raw.githubusercontent.com/${config.username}/${config.username}/main/profile/cards`;
+  const darkKey = `${name}-dark.svg`;
+  const lightKey = `${name}-light.svg`;
+  const darkVer = cardHashes?.[darkKey] ? `?v=${cardHashes[darkKey]}` : '';
+  const lightVer = cardHashes?.[lightKey] ? `?v=${cardHashes[lightKey]}` : '';
+  return `<picture><source media="(prefers-color-scheme: dark)" srcset="${base}/${darkKey}${darkVer}"><img alt="${esc(alt)}" src="${base}/${lightKey}${lightVer}" width="${width}"></picture>`;
 }
 
-function generateReadme(config) {
+function generateReadme(config, cardHashes = {}) {
   const projectCards = config.projects.map((p, idx) => {
     const slug = `project-${idx + 1}`;
     const alt = `${p.name} — ${p.description}`;
-    const pic = pictureTag(slug, alt, '49%');
+    const pic = pictureTag(config, slug, alt, '49%', cardHashes);
     if (p.url) {
       const attrs = /^https?:\/\//i.test(p.url) ? ' target="_blank" rel="noopener noreferrer"' : '';
       return `<a href="${esc(p.url)}"${attrs}>${pic}</a>`;
@@ -1722,33 +1727,33 @@ function generateReadme(config) {
     const slug = `link-${idx + 1}`;
     const alt = `${l.label}: ${l.sublabel}`;
     const attrs = /^https?:\/\//i.test(l.url) ? ' target="_blank" rel="noopener noreferrer"' : '';
-    return `<a href="${esc(l.url)}"${attrs}>${pictureTag(slug, alt, linkWidth)}</a>`;
+    return `<a href="${esc(l.url)}"${attrs}>${pictureTag(config, slug, alt, linkWidth, cardHashes)}</a>`;
   });
 
   return `<p align="center">
-  ${pictureTag('header', `${config.name} — ${config.role} (${config.location})`, '100%')}
+  ${pictureTag(config, 'header', `${config.name} — ${config.role} (${config.location})`, '100%', cardHashes)}
 </p>
 
 <p align="center">
-  ${pictureTag('about', `About ${config.name} — git log history`, '100%')}
+  ${pictureTag(config, 'about', `About ${config.name} — git log history`, '100%', cardHashes)}
 </p>
 
 <p align="center">
-  ${pictureTag('stack', `${config.name}'s tech stack: ${config.stack.map((s) => s.name).join(', ')}`, '100%')}
+  ${pictureTag(config, 'stack', `${config.name}'s tech stack: ${config.stack.map((s) => s.name).join(', ')}`, '100%', cardHashes)}
 </p>
 
 <p align="center">
-  ${pictureTag('stats', `${config.name}'s GitHub stats`, '49%')}
+  ${pictureTag(config, 'stats', `${config.name}'s GitHub stats`, '49%', cardHashes)}
   &nbsp;
-  ${pictureTag('languages', `${config.name}'s top programming languages`, '49%')}
+  ${pictureTag(config, 'languages', `${config.name}'s top programming languages`, '49%', cardHashes)}
 </p>
 
 <p align="center">
-  ${pictureTag('streak', `${config.name}'s GitHub contribution graph and streak`, '100%')}
+  ${pictureTag(config, 'streak', `${config.name}'s GitHub contribution graph and streak`, '100%', cardHashes)}
 </p>
 
 <p align="center">
-  ${pictureTag('projects-heading', 'Projects section heading', '100%')}
+  ${pictureTag(config, 'projects-heading', 'Projects section heading', '100%', cardHashes)}
 </p>
 
 <p align="center">
@@ -1768,7 +1773,7 @@ function generateReadme(config) {
 </p>
 
 <p align="center">
-  ${pictureTag('footer', 'git push origin main — Everything up-to-date', '100%')}
+  ${pictureTag(config, 'footer', 'git push origin main — Everything up-to-date', '100%', cardHashes)}
 </p>
 `;
 }
@@ -1826,14 +1831,17 @@ async function main() {
   }
 
   let totalBytes = 0;
+  const cardHashes = {};
   for (const [name, theme, promise] of tasks) {
     const svg = await promise;
-    const outPath = path.join(CARDS_DIR, `${name}-${theme}.svg`);
+    const fileName = `${name}-${theme}.svg`;
+    const outPath = path.join(CARDS_DIR, fileName);
     await fs.writeFile(outPath, svg, 'utf8');
+    cardHashes[fileName] = crypto.createHash('sha1').update(svg).digest('hex').slice(0, 8);
     totalBytes += Buffer.byteLength(svg, 'utf8');
   }
 
-  const readme = generateReadme(config);
+  const readme = generateReadme(config, cardHashes);
   await fs.writeFile(README_PATH, readme, 'utf8');
 
   console.log(`Rendered ${tasks.length} SVG cards (${Math.round(totalBytes / 1024)} KB total) and updated README.md.`);
