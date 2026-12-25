@@ -11,13 +11,13 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Wasim-Afreeth-Z/Wasim-Afreeth-Z/main/profile/cards/stats-dark.svg?v=842d22ef"><img alt="Wasim&apos;s GitHub stats" src="https://raw.githubusercontent.com/Wasim-Afreeth-Z/Wasim-Afreeth-Z/main/profile/cards/stats-light.svg?v=be4c8138" width="49%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Wasim-Afreeth-Z/Wasim-Afreeth-Z/main/profile/cards/stats-dark.svg?v=34222ff2"><img alt="Wasim&apos;s GitHub stats" src="https://raw.githubusercontent.com/Wasim-Afreeth-Z/Wasim-Afreeth-Z/main/profile/cards/stats-light.svg?v=5f7f83e1" width="49%"></picture>
   &nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Wasim-Afreeth-Z/Wasim-Afreeth-Z/main/profile/cards/languages-dark.svg?v=3fd9472e"><img alt="Wasim&apos;s top programming languages" src="https://raw.githubusercontent.com/Wasim-Afreeth-Z/Wasim-Afreeth-Z/main/profile/cards/languages-light.svg?v=657fa8a3" width="49%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Wasim-Afreeth-Z/Wasim-Afreeth-Z/main/profile/cards/languages-dark.svg?v=8822c53c"><img alt="Wasim&apos;s top programming languages" src="https://raw.githubusercontent.com/Wasim-Afreeth-Z/Wasim-Afreeth-Z/main/profile/cards/languages-light.svg?v=fbe7228e" width="49%"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Wasim-Afreeth-Z/Wasim-Afreeth-Z/main/profile/cards/streak-dark.svg?v=cb531d32"><img alt="Wasim&apos;s GitHub contribution graph and streak" src="https://raw.githubusercontent.com/Wasim-Afreeth-Z/Wasim-Afreeth-Z/main/profile/cards/streak-light.svg?v=44c7b60e" width="100%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Wasim-Afreeth-Z/Wasim-Afreeth-Z/main/profile/cards/streak-dark.svg?v=d75cd3b1"><img alt="Wasim&apos;s GitHub contribution graph and streak" src="https://raw.githubusercontent.com/Wasim-Afreeth-Z/Wasim-Afreeth-Z/main/profile/cards/streak-light.svg?v=280aa5f8" width="100%"></picture>
 </p>
 
 <p align="center">
