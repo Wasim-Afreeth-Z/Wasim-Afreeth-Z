@@ -62,6 +62,7 @@
     }
     .controls {
       display: flex;
+      flex-wrap: wrap;
       gap: 6px;
     }
     button {
@@ -132,15 +133,43 @@
       text-decoration: none;
       display: inline;
     }
-    .row-2 img, .row-2 a img { width: 49.2%; }
-    .row-2 { display: flex; justify-content: space-between; gap: 1.6%; margin-bottom: 12px; }
-    .row-2 > a { width: 49.2%; display: block; }
-    .row-2 > a img, .row-2 > img { width: 100%; }
-    .row-4 { display: flex; justify-content: space-between; gap: 1.5%; margin-bottom: 12px; }
-    .row-4 > a { flex: 1; display: block; }
-    .row-4 > a img { width: 100%; }
+    .row-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+    .row-2 > a { display: block; min-width: 0; }
+    .row-2 > a img, .row-2 > img { width: 100%; display: block; }
+    .row-4 {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+    .row-4 > a { display: block; min-width: 0; }
+    .row-4 > a img { width: 100%; display: block; }
     .side-by-side .readme-col { max-width: 720px; }
+    .mobile-preview .readme-col {
+      max-width: 390px;
+      padding: 16px;
+    }
+    .mobile-preview .row-2 { grid-template-columns: 1fr; gap: 10px; }
+    .mobile-preview .row-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+    .mobile-preview .stack p { margin-bottom: 10px; }
     .hidden { display: none !important; }
+    @media (max-width: 640px) {
+      header { padding: 10px 12px; }
+      .meta { display: none; }
+      main { padding: 14px 10px 36px; }
+      .readme-col { padding: 14px 12px; border-radius: 8px; }
+      .stack p { margin-bottom: 10px; }
+      .row-2 { grid-template-columns: 1fr; gap: 10px; margin-bottom: 10px; }
+      .row-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-bottom: 10px; }
+    }
+    @media (max-width: 380px) {
+      .row-4 { grid-template-columns: 1fr; }
+    }
   </style>
 </head>
 <body>
@@ -154,6 +183,7 @@
       <button id="btn-light" class="active" data-mode="light">Light</button>
       <button id="btn-dark" data-mode="dark">Dark</button>
       <button id="btn-both" data-mode="both">Side by Side</button>
+      <button id="btn-mobile" data-mode="mobile">Mobile (390px)</button>
       <button id="btn-reload">Replay Loops</button>
     </div>
   </header>
@@ -180,7 +210,7 @@
       'https://github.com/Wasim-Afreeth-Z',
       'https://www.linkedin.com/in/wasim-afreeth-z-347528268',
       'mailto:wasimafreeth36@gmail.com',
-      'https://wasim-portfolio-multipage-angular.netlify.app/',
+      'https://wasim-afreeth-z.github.io/Portfolio/#home',
     ];
 
     function buildStack(theme, cacheBust) {
@@ -232,16 +262,23 @@
 
       if (mode === 'light') {
         body.classList.remove('dark');
-        main.classList.remove('side-by-side');
+        main.classList.remove('side-by-side', 'mobile-preview');
         light.classList.remove('hidden');
         dark.classList.add('hidden');
       } else if (mode === 'dark') {
         body.classList.add('dark');
+        main.classList.remove('side-by-side', 'mobile-preview');
+        light.classList.add('hidden');
+        dark.classList.remove('hidden');
+      } else if (mode === 'mobile') {
+        body.classList.add('dark');
         main.classList.remove('side-by-side');
+        main.classList.add('mobile-preview');
         light.classList.add('hidden');
         dark.classList.remove('hidden');
       } else {
         body.classList.remove('dark');
+        main.classList.remove('mobile-preview');
         main.classList.add('side-by-side');
         light.classList.remove('hidden');
         dark.classList.remove('hidden');

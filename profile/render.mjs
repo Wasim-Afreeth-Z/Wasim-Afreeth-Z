@@ -1711,10 +1711,13 @@ function pictureTag(config, name, alt, width, cardHashes) {
 }
 
 function generateReadme(config, cardHashes = {}) {
+  // Use pixel widths so desktop stays side-by-side (~846px GitHub README column)
+  // while mobile (max-width: 100%) automatically stacks pairs full-width and wraps link buttons.
+  const pairWidth = '400';
   const projectCards = config.projects.map((p, idx) => {
     const slug = `project-${idx + 1}`;
     const alt = `${p.name} — ${p.description}`;
-    const pic = pictureTag(config, slug, alt, '49%', cardHashes);
+    const pic = pictureTag(config, slug, alt, pairWidth, cardHashes);
     if (p.url) {
       const attrs = /^https?:\/\//i.test(p.url) ? ' target="_blank" rel="noopener noreferrer"' : '';
       return `<a href="${esc(p.url)}"${attrs}>${pic}</a>`;
@@ -1722,7 +1725,7 @@ function generateReadme(config, cardHashes = {}) {
     return pic;
   });
 
-  const linkWidth = config.links.length === 4 ? '23%' : config.links.length === 3 ? '31%' : config.links.length === 2 ? '48%' : '100%';
+  const linkWidth = config.links.length === 4 ? '198' : config.links.length === 3 ? '265' : config.links.length === 2 ? '400' : '100%';
   const linkCards = config.links.map((l, idx) => {
     const slug = `link-${idx + 1}`;
     const alt = `${l.label}: ${l.sublabel}`;
@@ -1743,9 +1746,8 @@ function generateReadme(config, cardHashes = {}) {
 </p>
 
 <p align="center">
-  ${pictureTag(config, 'stats', `${config.name}'s GitHub stats`, '49%', cardHashes)}
-  &nbsp;
-  ${pictureTag(config, 'languages', `${config.name}'s top programming languages`, '49%', cardHashes)}
+  ${pictureTag(config, 'stats', `${config.name}'s GitHub stats`, pairWidth, cardHashes)}
+  ${pictureTag(config, 'languages', `${config.name}'s top programming languages`, pairWidth, cardHashes)}
 </p>
 
 <p align="center">
@@ -1758,18 +1760,16 @@ function generateReadme(config, cardHashes = {}) {
 
 <p align="center">
   ${projectCards[0]}
-  &nbsp;
   ${projectCards[1]}
 </p>
 
 <p align="center">
   ${projectCards[2]}
-  &nbsp;
   ${projectCards[3]}
 </p>
 
 <p align="center">
-  ${linkCards.join('\n  &nbsp;\n  ')}
+  ${linkCards.join('\n  ')}
 </p>
 
 <p align="center">
