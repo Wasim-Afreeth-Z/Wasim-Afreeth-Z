@@ -11,13 +11,13 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Wasim-Afreeth-Z/Wasim-Afreeth-Z/main/profile/cards/stats-dark.svg?v=34222ff2"><img alt="Wasim&apos;s GitHub stats" src="https://raw.githubusercontent.com/Wasim-Afreeth-Z/Wasim-Afreeth-Z/main/profile/cards/stats-light.svg?v=5f7f83e1" width="49%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Wasim-Afreeth-Z/Wasim-Afreeth-Z/main/profile/cards/stats-dark.svg?v=bcda9365"><img alt="Wasim&apos;s GitHub stats" src="https://raw.githubusercontent.com/Wasim-Afreeth-Z/Wasim-Afreeth-Z/main/profile/cards/stats-light.svg?v=4d2da3cd" width="49%"></picture>
   &nbsp;
   <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Wasim-Afreeth-Z/Wasim-Afreeth-Z/main/profile/cards/languages-dark.svg?v=8822c53c"><img alt="Wasim&apos;s top programming languages" src="https://raw.githubusercontent.com/Wasim-Afreeth-Z/Wasim-Afreeth-Z/main/profile/cards/languages-light.svg?v=fbe7228e" width="49%"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Wasim-Afreeth-Z/Wasim-Afreeth-Z/main/profile/cards/streak-dark.svg?v=d75cd3b1"><img alt="Wasim&apos;s GitHub contribution graph and streak" src="https://raw.githubusercontent.com/Wasim-Afreeth-Z/Wasim-Afreeth-Z/main/profile/cards/streak-light.svg?v=280aa5f8" width="100%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Wasim-Afreeth-Z/Wasim-Afreeth-Z/main/profile/cards/streak-dark.svg?v=8f2e227e"><img alt="Wasim&apos;s GitHub contribution graph and streak" src="https://raw.githubusercontent.com/Wasim-Afreeth-Z/Wasim-Afreeth-Z/main/profile/cards/streak-light.svg?v=24ffcc9e" width="100%"></picture>
 </p>
 
 <p align="center">
@@ -33,7 +33,7 @@
 <p align="center">
   <a href="https://e-commerce-website-fullstack.netlify.app/" target="_blank" rel="noopener noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Wasim-Afreeth-Z/Wasim-Afreeth-Z/main/profile/cards/project-3-dark.svg?v=6629900f"><img alt="E-commerce Website — E-commerce platform with authentication, cart management, product search, filtering, and admin product and order management." src="https://raw.githubusercontent.com/Wasim-Afreeth-Z/Wasim-Afreeth-Z/main/profile/cards/project-3-light.svg?v=9f1146ce" width="49%"></picture></a>
   &nbsp;
-  <a href="https://github.com/Wasim-Afreeth-Z?tab=repositories" target="_blank" rel="noopener noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Wasim-Afreeth-Z/Wasim-Afreeth-Z/main/profile/cards/project-4-dark.svg?v=877a0fe2"><img alt="More on GitHub — Browse all public repositories, experiments, and source code on my GitHub profile." src="https://raw.githubusercontent.com/Wasim-Afreeth-Z/Wasim-Afreeth-Z/main/profile/cards/project-4-light.svg?v=fedf2926" width="49%"></picture></a>
+  <a href="https://github.com/Wasim-Afreeth-Z?tab=repositories" target="_blank" rel="noopener noreferrer"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Wasim-Afreeth-Z/Wasim-Afreeth-Z/main/profile/cards/project-4-dark.svg?v=8f0b77a3"><img alt="More on GitHub — Browse all public repositories, experiments, and source code on my GitHub profile." src="https://raw.githubusercontent.com/Wasim-Afreeth-Z/Wasim-Afreeth-Z/main/profile/cards/project-4-light.svg?v=1472bdb5" width="49%"></picture></a>
 </p>
 
 <p align="center">
