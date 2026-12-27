@@ -55,18 +55,17 @@
   <!-- Month labels -->
   <g>
     <text x="72" y="100" class="str-axis">Dec</text>
-    <text x="101" y="100" class="str-axis">Jan</text>
-    <text x="159" y="100" class="str-axis">Feb</text>
-    <text x="217" y="100" class="str-axis">Mar</text>
-    <text x="289.5" y="100" class="str-axis">Apr</text>
-    <text x="347.5" y="100" class="str-axis">May</text>
-    <text x="420" y="100" class="str-axis">Jun</text>
-    <text x="478" y="100" class="str-axis">Jul</text>
-    <text x="536" y="100" class="str-axis">Aug</text>
-    <text x="608.5" y="100" class="str-axis">Sep</text>
-    <text x="666.5" y="100" class="str-axis">Oct</text>
-    <text x="724.5" y="100" class="str-axis">Nov</text>
-    <text x="797" y="100" class="str-axis">Dec</text>
+    <text x="144.5" y="100" class="str-axis">Feb</text>
+    <text x="202.5" y="100" class="str-axis">Mar</text>
+    <text x="275" y="100" class="str-axis">Apr</text>
+    <text x="333" y="100" class="str-axis">May</text>
+    <text x="405.5" y="100" class="str-axis">Jun</text>
+    <text x="463.5" y="100" class="str-axis">Jul</text>
+    <text x="521.5" y="100" class="str-axis">Aug</text>
+    <text x="594" y="100" class="str-axis">Sep</text>
+    <text x="652" y="100" class="str-axis">Oct</text>
+    <text x="710" y="100" class="str-axis">Nov</text>
+    <text x="782.5" y="100" class="str-axis">Dec</text>
   </g>
 
   <!-- Day labels -->
@@ -416,14 +415,14 @@
     <rect class="str-c str-w12" x="753.5" y="199" width="11.7" height="11.7" rx="2.5" fill="#24100F"/>
     <rect class="str-c str-w12" x="768" y="112" width="11.7" height="11.7" rx="2.5" fill="#24100F"/>
     <rect class="str-c str-w12" x="768" y="126.5" width="11.7" height="11.7" rx="2.5" fill="#24100F"/>
-    <rect class="str-c str-w12" x="768" y="141" width="11.7" height="11.7" rx="2.5" fill="#24100F"/>
+    <rect class="str-c str-w12" x="768" y="141" width="11.7" height="11.7" rx="2.5" fill="#5A0D12"/>
     <rect class="str-c str-w12" x="768" y="155.5" width="11.7" height="11.7" rx="2.5" fill="#24100F"/>
-    <rect class="str-c str-w12" x="768" y="170" width="11.7" height="11.7" rx="2.5" fill="#24100F"/>
+    <rect class="str-c str-w12" x="768" y="170" width="11.7" height="11.7" rx="2.5" fill="#5A0D12"/>
     <rect class="str-c str-w12" x="768" y="184.5" width="11.7" height="11.7" rx="2.5" fill="#24100F"/>
     <rect class="str-c str-w12" x="768" y="199" width="11.7" height="11.7" rx="2.5" fill="#24100F"/>
-    <rect class="str-c str-w13" x="782.5" y="112" width="11.7" height="11.7" rx="2.5" fill="#24100F"/>
+    <rect class="str-c str-w13" x="782.5" y="112" width="11.7" height="11.7" rx="2.5" fill="#5A0D12"/>
     <rect class="str-c str-w13" x="782.5" y="126.5" width="11.7" height="11.7" rx="2.5" fill="#24100F"/>
-    <rect class="str-c str-w13" x="782.5" y="141" width="11.7" height="11.7" rx="2.5" fill="#5A0D12"/>
+    <rect class="str-c str-w13" x="782.5" y="141" width="11.7" height="11.7" rx="2.5" fill="#24100F"/>
     <rect class="str-c str-w13" x="782.5" y="155.5" width="11.7" height="11.7" rx="2.5" fill="#24100F"/>
     <rect class="str-c str-w13" x="782.5" y="170" width="11.7" height="11.7" rx="2.5" fill="#5A0D12"/>
     <rect class="str-c str-w13" x="782.5" y="184.5" width="11.7" height="11.7" rx="2.5" fill="#24100F"/>
@@ -432,23 +431,17 @@
     <rect class="str-c str-w13" x="797" y="126.5" width="11.7" height="11.7" rx="2.5" fill="#24100F"/>
     <rect class="str-c str-w13" x="797" y="141" width="11.7" height="11.7" rx="2.5" fill="#24100F"/>
     <rect class="str-c str-w13" x="797" y="155.5" width="11.7" height="11.7" rx="2.5" fill="#24100F"/>
-    <rect class="str-c str-w13" x="797" y="170" width="11.7" height="11.7" rx="2.5" fill="#5A0D12"/>
+    <rect class="str-c str-w13" x="797" y="170" width="11.7" height="11.7" rx="2.5" fill="#24100F"/>
     <rect class="str-c str-w13" x="797" y="184.5" width="11.7" height="11.7" rx="2.5" fill="#24100F"/>
     <rect class="str-c str-w13" x="797" y="199" width="11.7" height="11.7" rx="2.5" fill="#24100F"/>
-    <rect class="str-c str-w13" x="811.5" y="112" width="11.7" height="11.7" rx="2.5" fill="#5A0D12"/>
+    <rect class="str-c str-w13" x="811.5" y="112" width="11.7" height="11.7" rx="2.5" fill="#24100F"/>
     <rect class="str-c str-w13" x="811.5" y="126.5" width="11.7" height="11.7" rx="2.5" fill="#24100F"/>
-    <rect class="str-c str-w13" x="811.5" y="141" width="11.7" height="11.7" rx="2.5" fill="#24100F"/>
+    <rect class="str-c str-w13" x="811.5" y="141" width="11.7" height="11.7" rx="2.5" fill="#5A0D12"/>
     <rect class="str-c str-w13" x="811.5" y="155.5" width="11.7" height="11.7" rx="2.5" fill="#24100F"/>
-    <rect class="str-c str-w13" x="811.5" y="170" width="11.7" height="11.7" rx="2.5" fill="#24100F"/>
-    <rect class="str-c str-w13" x="811.5" y="184.5" width="11.7" height="11.7" rx="2.5" fill="#24100F"/>
-    <rect class="str-c str-w13" x="811.5" y="199" width="11.7" height="11.7" rx="2.5" fill="#24100F"/>
+    <rect class="str-c str-s0" x="811.5" y="170" width="11.7" height="11.7" rx="2.5" fill="#FF5A5E" stroke="#FF8B8E" stroke-width="1.2" stroke-opacity="0.95"/>
+    <rect class="str-c str-s1" x="811.5" y="184.5" width="11.7" height="11.7" rx="2.5" fill="#FF5A5E" stroke="#FF8B8E" stroke-width="1.2" stroke-opacity="0.95"/>
+    <rect class="str-c str-s2" x="811.5" y="199" width="11.7" height="11.7" rx="2.5" fill="#FF5A5E" stroke="#FF8B8E" stroke-width="1.2" stroke-opacity="0.95"/>
     <rect class="str-c str-w13" x="826" y="112" width="11.7" height="11.7" rx="2.5" fill="#24100F"/>
-    <rect class="str-c str-w13" x="826" y="126.5" width="11.7" height="11.7" rx="2.5" fill="#24100F"/>
-    <rect class="str-c str-w13" x="826" y="141" width="11.7" height="11.7" rx="2.5" fill="#5A0D12"/>
-    <rect class="str-c str-w13" x="826" y="155.5" width="11.7" height="11.7" rx="2.5" fill="#24100F"/>
-    <rect class="str-c str-s0" x="826" y="170" width="11.7" height="11.7" rx="2.5" fill="#FF5A5E" stroke="#FF8B8E" stroke-width="1.2" stroke-opacity="0.95"/>
-    <rect class="str-c str-s1" x="826" y="184.5" width="11.7" height="11.7" rx="2.5" fill="#FF5A5E" stroke="#FF8B8E" stroke-width="1.2" stroke-opacity="0.95"/>
-    <rect class="str-c str-s2" x="826" y="199" width="11.7" height="11.7" rx="2.5" fill="#FF5A5E" stroke="#FF8B8E" stroke-width="1.2" stroke-opacity="0.95"/>
   </g>
 
   <!-- Legend below graph -->
