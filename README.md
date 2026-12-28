@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Wasim-Afreeth-Z/Wasim-Afreeth-Z/main/profile/cards/streak-dark.svg?v=41109f22"><img alt="Wasim&apos;s GitHub contribution graph and streak" src="https://raw.githubusercontent.com/Wasim-Afreeth-Z/Wasim-Afreeth-Z/main/profile/cards/streak-light.svg?v=d55d12d3" width="100%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Wasim-Afreeth-Z/Wasim-Afreeth-Z/main/profile/cards/streak-dark.svg?v=63cfbdc6"><img alt="Wasim&apos;s GitHub contribution graph and streak" src="https://raw.githubusercontent.com/Wasim-Afreeth-Z/Wasim-Afreeth-Z/main/profile/cards/streak-light.svg?v=9eb44f75" width="100%"></picture>
 </p>
 
 <p align="center">

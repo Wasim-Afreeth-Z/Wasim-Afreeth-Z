@@ -442,6 +442,7 @@
     <rect class="str-c str-s1" x="811.5" y="184.5" width="11.7" height="11.7" rx="2.5" fill="#FF5A5E" stroke="#FF8B8E" stroke-width="1.2" stroke-opacity="0.95"/>
     <rect class="str-c str-s2" x="811.5" y="199" width="11.7" height="11.7" rx="2.5" fill="#FF5A5E" stroke="#FF8B8E" stroke-width="1.2" stroke-opacity="0.95"/>
     <rect class="str-c str-w13" x="826" y="112" width="11.7" height="11.7" rx="2.5" fill="#24100F"/>
+    <rect class="str-c str-w13" x="826" y="126.5" width="11.7" height="11.7" rx="2.5" fill="#24100F"/>
   </g>
 
   <!-- Legend below graph -->
@@ -471,8 +472,8 @@
     <rect x="918" y="162" width="322" height="60" rx="10" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
     <rect x="932" y="186" width="10" height="10" rx="2.2" fill="#9A1218"/>
     <text x="952" y="185" class="str-mlbl">CURRENT STREAK</text>
-    <text x="952" y="208" class="str-mval">3 days</text>
-    <text x="1226" y="207" text-anchor="end" class="str-mdate">Dec 24 – Dec 26</text>
+    <text x="952" y="208" class="str-mval">0 days</text>
+    <text x="1226" y="207" text-anchor="end" class="str-mdate">No active streak</text>
 
     <rect x="918" y="234" width="322" height="60" rx="10" fill="#24100F" stroke="#E1141A" stroke-width="1.2"/>
     <rect x="932" y="258" width="10" height="10" rx="2.2" fill="#E1141A"/>
